@@ -1,0 +1,800 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .hb { max-width: 1040px; margin: 0 auto; display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .hb h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0; text-wrap: balance; }
+  .hb h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .hb h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .hb p { margin: 0; max-width: 68ch; line-height: 1.6; }
+  .hb-eyebrow { font-size: var(--cds-font-size-caption); letter-spacing: .06em; text-transform: uppercase; color: var(--color-fg-muted); }
+  .hb-lede { font-size: 1.12rem; }
+  .hb-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.5; }
+  .hb-head { display: grid; gap: var(--cds-gap-md); }
+  .hb-section { display: grid; gap: var(--cds-gap-md); min-width: 0; }
+  .hb-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--cds-gap-md); }
+  .hb-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); align-content: start; min-width: 0; }
+  .hb-tile .hb-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .hb-tile .hb-cmp { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+  .hb-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .hb-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg) var(--cds-gap-xl); }
+  .hb-chartbox { display: grid; gap: var(--cds-gap-xs); min-width: 0; }
+  .hb-chart { position: relative; min-height: 220px; min-width: 0; }
+  .hb-chart.hb-tall { min-height: 300px; }
+  .hb-chart svg { display: block; overflow: visible; }
+  .hb-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-lg); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .hb-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .hb-sw { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+  .hb-sw.hb-dash { background: none !important; border-top: 2px dashed var(--color-fg-muted); height: 0; }
+  .hb-sw.hb-band { height: 10px; opacity: .3; }
+  .hb-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); align-items: center; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .hb-controls label { display: inline-flex; gap: 8px; align-items: center; }
+  .hb-grid line { stroke: var(--cds-chart-grid); }
+  .hb-axis text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .hb-ref { stroke: var(--cds-chart-reference); stroke-dasharray: 3 3; }
+  .hb-lbl { fill: var(--color-fg); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .hb-lbl.hb-soft { fill: var(--cds-text-secondary); }
+  .hb-cross { stroke: var(--cds-chart-axis); }
+  .hb-tip { position: absolute; pointer-events: none; z-index: 5; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); line-height: 1.5; min-width: 140px; max-width: 260px; font-variant-numeric: tabular-nums; }
+  .hb-tip b { font-weight: var(--cds-font-weight-medium); }
+  .hb-tip .hb-tr { display: flex; justify-content: space-between; gap: 12px; }
+  .hb-tip .hb-tk { color: var(--cds-text-secondary); display: inline-flex; align-items: center; gap: 6px; }
+  .hb-bars { display: grid; gap: 10px; min-height: 200px; }
+  .hb-bar { display: grid; gap: 4px; font-size: var(--cds-font-size-caption); }
+  .hb-bar-top { display: flex; justify-content: space-between; gap: 12px; }
+  .hb-bar-top span:last-child { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .hb-bar-track { height: 8px; }
+  .hb-bar-fill { height: 100%; border-radius: 0 4px 4px 0; min-width: 2px; }
+  .hb-tablewrap { overflow-x: auto; min-width: 0; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+  .hb table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .hb th, .hb td { padding: 7px 10px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .hb th:first-child, .hb td:first-child, .hb th.hb-l, .hb td.hb-l { text-align: left; }
+  .hb thead th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); background: var(--color-panel); position: sticky; top: 0; }
+  .hb thead th[data-sort] { cursor: pointer; user-select: none; }
+  .hb thead th[data-sort]:hover, .hb thead th[data-sort]:focus-visible { color: var(--color-fg); }
+  .hb thead th[aria-sort="ascending"]::after { content: " ▲"; font-size: .7em; }
+  .hb thead th[aria-sort="descending"]::after { content: " ▼"; font-size: .7em; }
+  .hb tbody tr:last-child td { border-bottom: 0; }
+  .hb-inst { max-height: 520px; overflow: auto; }
+  .hb-chosen { color: var(--color-ok); }
+  .hb details { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
+  .hb summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .hb-methods { display: grid; gap: var(--cds-gap-lg); padding-top: var(--cds-pad-md); }
+  .hb-methods section { display: grid; gap: var(--cds-gap-sm); min-width: 0; }
+  .hb-methods ul { margin: 0; padding-left: 1.2em; max-width: 68ch; line-height: 1.6; }
+  .hb code, .hb pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+  .hb pre { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); overflow-x: auto; margin: 0; }
+  .hb-warn { border-left: 3px solid var(--color-warn); padding-left: var(--cds-pad-md); }
+  @media print { .hb-controls { display: none; } .hb-inst { max-height: none; } }
+</style>
+
+<div class="hb">
+  <header class="hb-head" id="top">
+    <div class="hb-eyebrow">IPEDS, fall 2014 to fall 2023 · public and private nonprofit 4-year institutions</div>
+    <h1>HBCU Demand, 2014–2023</h1>
+    <p class="hb-lede" id="takeaway">Applications to HBCUs rose <b class="hb-num" data-draw="h-apps-hbcu" data-source="headline" data-field="apps_chg" data-where="group=HBCU">—</b> from fall 2019 to fall 2023, against <b class="hb-num" data-draw="h-apps-peer" data-source="headline" data-field="apps_chg" data-where="group=Matched peers">—</b> at matched peer institutions. First-time enrollment rose <b class="hb-num" data-draw="h-enr-hbcu" data-source="headline" data-field="enrolled_chg" data-where="group=HBCU">—</b> while peers changed by <b class="hb-num" data-draw="h-enr-peer" data-source="headline" data-field="enrolled_chg" data-where="group=Matched peers">—</b>. Most of the application jump is recent: HBCU applications were up <span class="hb-num" data-draw="h-apps-22" data-source="headline" data-field="apps_chg_2022" data-where="group=HBCU">—</span> through 2022, then grew <span class="hb-num" data-draw="h-apps-yoy" data-source="headline" data-field="apps_yoy_2023" data-where="group=HBCU">—</span> in fall 2023 alone.</p>
+    <p class="hb-muted hb-warn">Fall 2023 is the latest IPEDS year and NCES still marks it provisional. Counts come from a balanced panel of <span class="hb-num" data-draw="n-hbcu" data-source="summary" data-field="value" data-row="8">—</span> HBCUs that reported their full admissions funnel every year; open-admission HBCUs do not report applications and are absent from the funnel figures.</p>
+  </header>
+
+  <section class="hb-tiles" id="tiles" aria-label="Key figures, fall 2019 to fall 2023">
+    <div class="hb-tile" id="tile-apps">
+      <div class="hb-eyebrow">Applications, 2019 → 2023</div>
+      <div class="hb-big" data-draw="t-apps" data-source="headline" data-field="apps_chg" data-where="group=HBCU">—</div>
+      <div class="hb-cmp">Matched peers <span data-draw="t-apps-p" data-source="headline" data-field="apps_chg" data-where="group=Matched peers">—</span> · all non-HBCU <span data-draw="t-apps-a" data-source="headline" data-field="apps_chg" data-where="group=All non-HBCU 4-year">—</span></div>
+    </div>
+    <div class="hb-tile" id="tile-enrolled">
+      <div class="hb-eyebrow">First-time enrolled, 2019 → 2023</div>
+      <div class="hb-big" data-draw="t-enr" data-source="headline" data-field="enrolled_chg" data-where="group=HBCU">—</div>
+      <div class="hb-cmp">Matched peers <span data-draw="t-enr-p" data-source="headline" data-field="enrolled_chg" data-where="group=Matched peers">—</span> · all non-HBCU <span data-draw="t-enr-a" data-source="headline" data-field="enrolled_chg" data-where="group=All non-HBCU 4-year">—</span></div>
+    </div>
+    <div class="hb-tile" id="tile-admit">
+      <div class="hb-eyebrow">Admit rate, fall 2023</div>
+      <div class="hb-big" data-draw="t-ar" data-source="headline" data-field="admit_rate_2023" data-where="group=HBCU">—</div>
+      <div class="hb-cmp">2019: <span data-draw="t-ar-19" data-source="headline" data-field="admit_rate_2019" data-where="group=HBCU">—</span> · peers 2023: <span data-draw="t-ar-p" data-source="headline" data-field="admit_rate_2023" data-where="group=Matched peers">—</span></div>
+    </div>
+    <div class="hb-tile" id="tile-yield">
+      <div class="hb-eyebrow">Yield, fall 2023</div>
+      <div class="hb-big" data-draw="t-yd" data-source="headline" data-field="yield_2023" data-where="group=HBCU">—</div>
+      <div class="hb-cmp">2019: <span data-draw="t-yd-19" data-source="headline" data-field="yield_2019" data-where="group=HBCU">—</span> · peers 2023: <span data-draw="t-yd-p" data-source="headline" data-field="yield_2023" data-where="group=Matched peers">—</span></div>
+    </div>
+  </section>
+
+  <section class="hb-section" id="funnel">
+    <h2>The admissions funnel, 2014–2023</h2>
+    <p>Applications and first-time enrollment are indexed to fall 2019 = 100, so groups of very different size share an axis. Admit rate is admits over applications and yield is first-time enrollees over admits, both pooled across institutions (ratio of sums).</p>
+    <div class="hb-legend" id="funnel-legend">
+      <span><i class="hb-sw" data-series="0"></i>HBCUs</span>
+      <span><i class="hb-sw" data-series="1"></i>Matched peers</span>
+      <span><i class="hb-sw" data-series="2"></i>All non-HBCU 4-year</span>
+    </div>
+    <div class="hb-grid2">
+      <div class="hb-chartbox" id="chart-apps"><h3>Applications (2019 = 100)</h3><div class="hb-chart dash-skeleton" data-draw="c-apps" data-source="funnel"></div></div>
+      <div class="hb-chartbox" id="chart-enrolled"><h3>First-time enrolled (2019 = 100)</h3><div class="hb-chart dash-skeleton" data-draw="c-enrolled" data-source="funnel"></div></div>
+      <div class="hb-chartbox" id="chart-admit"><h3>Admit rate</h3><div class="hb-chart dash-skeleton" data-draw="c-admit" data-source="funnel"></div></div>
+      <div class="hb-chartbox" id="chart-yield"><h3>Yield</h3><div class="hb-chart dash-skeleton" data-draw="c-yield" data-source="funnel"></div></div>
+    </div>
+    <p class="hb-muted">Yield fell in every group as students sent more applications each. HBCU yield fell from a lower base, so the same admitted class now produces fewer enrollees per admit.</p>
+  </section>
+
+  <section class="hb-section" id="decomposition">
+    <h2>Where the first-time enrollment change came from</h2>
+    <p>First-time enrollment equals applications × admit rate × yield, so its log change splits exactly into those three parts. Bars are in log points (100 × log change; small values read roughly as percent).</p>
+    <div class="hb-controls">
+      <label for="dec-period">Period
+        <select class="dash-select" id="dec-period" aria-label="Period">
+          <option value="2019-2023">2019 to 2023</option>
+          <option value="2014-2019">2014 to 2019</option>
+        </select>
+      </label>
+      <div class="hb-legend"><span><i class="hb-sw" data-series="0"></i>HBCUs</span><span><i class="hb-sw" data-series="1"></i>Matched peers</span></div>
+    </div>
+    <div class="hb-chart dash-skeleton" id="chart-decomp" data-draw="c-decomp" data-source="decomposition"></div>
+    <p class="hb-muted">From 2019 to 2023 HBCUs converted application growth into enrollment growth, with yield losses absorbing part of it. Peers grew applications less and offset falling yield by admitting a larger share.</p>
+  </section>
+
+  <section class="hb-section" id="event-study">
+    <h2>Relative to matched peers, HBCUs gained first-time students</h2>
+    <p>Each point is the HBCU-specific change since fall 2019 from a two-way fixed-effects regression (institution and year effects), with a 95% interval clustered by institution. Peers are the three nearest non-HBCU institutions in the same sector on 2019 applications, admit rate, yield, enrollment and 2014–19 application growth.</p>
+    <div class="hb-controls">
+      <label for="es-outcome">Outcome
+        <select class="dash-select" id="es-outcome" aria-label="Outcome">
+          <option value="enrolled">First-time enrolled (log)</option>
+          <option value="apps">Applications (log)</option>
+          <option value="admits">Admits (log)</option>
+          <option value="admit_rate">Admit rate</option>
+          <option value="yield_rate">Yield</option>
+        </select>
+      </label>
+      <label for="es-spec">Comparison
+        <select class="dash-select" id="es-spec" aria-label="Comparison group">
+          <option value="peers">Matched peers</option>
+          <option value="peers_testctrl">Matched peers, test-policy control</option>
+          <option value="all">All non-HBCU 4-year</option>
+        </select>
+      </label>
+    </div>
+    <div class="hb-chart hb-tall dash-skeleton" id="chart-es" data-draw="c-es" data-source="event_study"></div>
+    <p class="hb-muted" data-draw="es-note" data-source="event_study">—</p>
+    <p>By fall 2023, HBCU first-time enrollment was <b class="hb-num" data-draw="es-enr" data-source="event_study" data-field="coef" data-where="outcome=enrolled&amp;spec=peers&amp;year=2023">—</b> log points above the peer trend (95% CI <span class="hb-num" data-draw="es-enr-lo" data-source="event_study" data-field="lo" data-where="outcome=enrolled&amp;spec=peers&amp;year=2023">—</span> to <span class="hb-num" data-draw="es-enr-hi" data-source="event_study" data-field="hi" data-where="outcome=enrolled&amp;spec=peers&amp;year=2023">—</span>). Applications were <b class="hb-num" data-draw="es-apps" data-source="event_study" data-field="coef" data-where="outcome=apps&amp;spec=peers&amp;year=2023">—</b> log points above, but HBCU applications were already outpacing peers in 2016–2018 (joint pre-trend test p = <span class="hb-num" data-draw="es-apps-p" data-source="event_study" data-field="pretrend_p" data-where="outcome=apps&amp;spec=peers&amp;year=2023">—</span>), so the application gap is less cleanly a post-2019 change than the enrollment gap. This design is descriptive: it shows when HBCUs and their peers diverged, not why.</p>
+    <h3>Fall 2023 estimate across specifications</h3>
+    <div class="hb-tablewrap">
+      <table id="robust-table" data-source="event_study" data-row-key="outcome,spec,year">
+        <thead><tr><th class="hb-l">Specification</th><th class="hb-l">Outcome</th><th data-field="coef">Estimate</th><th data-field="lo">95% CI low</th><th data-field="hi">95% CI high</th><th data-field="pretrend_p">Pre-trend p</th><th data-field="n_inst">Institutions</th></tr></thead>
+        <tbody data-draw="robust-body"></tbody>
+      </table>
+    </div>
+    <p class="hb-muted">Dropping the five HBCUs that contributed most to application growth, or HBCUs with flagged reporting spikes, leaves the enrollment estimate between 0.13 and 0.17 and its interval above zero.</p>
+  </section>
+
+  <section class="hb-section" id="concentration">
+    <h2>The application surge is broad, but a few campuses carry the pooled total</h2>
+    <p><span class="hb-num" data-draw="c-n-grow" data-source="summary" data-field="value" data-row="7">—</span> of <span class="hb-num" data-draw="c-n" data-source="summary" data-field="value" data-row="8">—</span> HBCUs received more applications in 2023 than in 2019, and the median HBCU grew <b class="hb-num" data-draw="c-med-h" data-source="summary" data-field="value" data-row="0">—</b>, against <span class="hb-num" data-draw="c-med-p" data-source="summary" data-field="value" data-row="1">—</span> for the median matched peer and <span class="hb-num" data-draw="c-med-a" data-source="summary" data-field="value" data-row="2">—</span> for the median non-HBCU. Still, five institutions account for <b class="hb-num" data-draw="c-top5" data-source="summary" data-field="value" data-row="6">—</b> of the pooled increase.</p>
+    <h3>Largest contributors to the 2019–2023 increase in HBCU applications</h3>
+    <div class="hb-bars dash-skeleton" id="chart-contrib" data-draw="c-contrib" data-source="concentration"></div>
+  </section>
+
+  <section class="hb-section" id="enrollment">
+    <h2>Total fall enrollment has barely moved</h2>
+    <p>The first-time gains have not yet shown up in headcount. Total fall enrollment at <span class="hb-num" data-draw="e-n" data-source="enrollment" data-field="n_inst" data-where="group=HBCU&amp;year=2023">—</span> HBCUs reporting every year was <span class="hb-num" data-draw="e-23" data-source="enrollment" data-field="enroll_total" data-where="group=HBCU&amp;year=2023">—</span> in 2023, against <span class="hb-num" data-draw="e-19" data-source="enrollment" data-field="enroll_total" data-where="group=HBCU&amp;year=2019">—</span> in 2019 and <span class="hb-num" data-draw="e-10" data-source="enrollment" data-field="enroll_total" data-where="group=HBCU&amp;year=2010">—</span> in 2010. Larger entering classes take four or more years to work through, so headcount lags the funnel.</p>
+    <div class="hb-legend"><span><i class="hb-sw" data-series="0"></i>HBCUs</span><span><i class="hb-sw" data-series="2"></i>All non-HBCU 4-year</span></div>
+    <div class="hb-chartbox" id="chart-enroll-box"><h3>Total fall enrollment (2019 = 100)</h3><div class="hb-chart dash-skeleton" id="chart-enroll" data-draw="c-enroll" data-source="enrollment"></div></div>
+  </section>
+
+  <section class="hb-section" id="forecast">
+    <h2>Forecast to fall 2026</h2>
+    <p>Each series is forecast on the log scale with the model that did best in a rolling-origin backtest, chosen by a rule fixed in advance. With 10 annual points for the funnel and 14 for headcount, the intervals carry the message: the range is wide and the 2023 jump drives the trend.</p>
+    <div class="hb-controls">
+      <label for="fc-series">Series
+        <select class="dash-select" id="fc-series" aria-label="Series to forecast">
+          <option value="apps">Applications</option>
+          <option value="admits">Admits</option>
+          <option value="enrolled">First-time enrolled</option>
+          <option value="enroll_total">Total fall enrollment</option>
+        </select>
+      </label>
+      <div class="hb-legend"><span><i class="hb-sw" data-series="0"></i>Actual</span><span><i class="hb-sw hb-dash"></i>Forecast</span><span><i class="hb-sw hb-band" data-series="0"></i>80% and 95% intervals</span></div>
+    </div>
+    <div class="hb-chart hb-tall dash-skeleton" id="chart-fc" data-draw="c-fc" data-source="forecast"></div>
+    <p data-draw="fc-note" data-source="forecast">—</p>
+    <h3>Backtest: mean absolute percentage error by model</h3>
+    <div class="hb-tablewrap">
+      <table id="backtest-table" data-source="backtest" data-row-key="series,model,h">
+        <thead><tr><th class="hb-l">Model</th><th data-field="h">Years ahead</th><th data-field="mape">MAPE</th><th data-field="n_forecasts">Forecasts scored</th><th class="hb-l">Used</th></tr></thead>
+        <tbody data-draw="bt-body"></tbody>
+      </table>
+    </div>
+    <p class="hb-muted">IPEDS fall 2024 admissions data will test these forecasts when NCES releases it.</p>
+  </section>
+
+  <section class="hb-section" id="institutions">
+    <h2>Institutions in the funnel panel</h2>
+    <p class="hb-muted">Select a column heading to sort. Rates and enrollment are for fall 2023.</p>
+    <div class="hb-tablewrap hb-inst">
+      <table id="inst-table" data-source="institutions" data-row-key="unitid">
+        <thead><tr>
+          <th class="hb-l" data-field="name" data-sort="name" tabindex="0">Institution</th>
+          <th class="hb-l" data-field="state" data-sort="state" tabindex="0">State</th>
+          <th class="hb-l" data-field="sector_label" data-sort="sector_label" tabindex="0">Sector</th>
+          <th data-field="apps_2019" data-sort="apps_2019" tabindex="0">Apps 2019</th>
+          <th data-field="apps_2023" data-sort="apps_2023" tabindex="0">Apps 2023</th>
+          <th data-field="growth_19_23" data-sort="growth_19_23" tabindex="0" aria-sort="descending">Change</th>
+          <th data-field="admit_rate" data-sort="admit_rate" tabindex="0">Admit rate</th>
+          <th data-field="yield_rate" data-sort="yield_rate" tabindex="0">Yield</th>
+          <th data-field="enrolled" data-sort="enrolled" tabindex="0">First-time</th>
+          <th data-field="enroll_total" data-sort="enroll_total" tabindex="0">Total</th>
+        </tr></thead>
+        <tbody data-draw="inst-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details id="methods">
+    <summary>Data, methods and limitations</summary>
+    <div class="hb-methods">
+      <section id="m-data">
+        <h3>Data</h3>
+        <ul>
+          <li>IPEDS complete data files from NCES: Admissions and Test Scores (ADM, 2014–2023), Fall Enrollment part A (EF A, 2010–2023), and Institutional Characteristics directory (HD, 2010–2023). The admissions component exists as its own file only from 2014.</li>
+          <li>An institution counts as an HBCU if the HD file flags it in any year from 2010 to 2023 (<span class="hb-num" data-draw="m-nall" data-source="summary" data-field="value" data-row="9">—</span> institutions; <span class="hb-num" data-draw="m-n4" data-source="summary" data-field="value" data-row="10">—</span> are public or private nonprofit 4-year).</li>
+          <li>Only values IPEDS marks as reported are used. Imputed, not-applicable and reported-elsewhere values are treated as missing.</li>
+          <li>Where NCES has published a revised file, the revised file is used. Fall 2023 has no revision yet and is provisional.</li>
+        </ul>
+      </section>
+      <section id="m-sample">
+        <h3>Sample</h3>
+        <ul>
+          <li>Funnel figures use a balanced panel: public and private nonprofit 4-year institutions that reported applications, admits, first-time enrollment and total enrollment in all ten years. Balancing removes changes in which schools report, at the cost of dropping intermittent reporters.</li>
+          <li>Open-admission institutions do not report applications or admits, so the funnel describes selective HBCUs. Total enrollment uses its own balanced panel for 2010–2023, which includes open-admission schools.</li>
+          <li>Pooled rates are ratios of sums, so large institutions weigh more. Institution medians are reported alongside them where the two differ.</li>
+        </ul>
+      </section>
+      <section id="m-peers">
+        <h3>Peer matching</h3>
+        <p>Each HBCU is matched, with replacement, to its three nearest non-HBCU institutions in the same sector by Euclidean distance on standardized 2019 log applications, admit rate, yield, log total enrollment, and 2014–2019 log application growth. Balance before and after matching, as standardized mean differences:</p>
+        <div class="hb-tablewrap">
+          <table id="balance-table" data-source="balance" data-row-key="feature">
+            <thead><tr><th class="hb-l" data-field="feature">Feature</th><th data-field="hbcu_mean">HBCU mean</th><th data-field="peer_mean">Peer mean</th><th data-field="all_nonhbcu_mean">All non-HBCU mean</th><th data-field="smd_before">SMD before</th><th data-field="smd_after">SMD after</th></tr></thead>
+            <tbody data-draw="bal-body"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="m-es">
+        <h3>Event study</h3>
+        <p><code>y_it = a_i + g_t + Σ_k b_k · HBCU_i · 1[t = k] + e_it</code>, with fall 2019 as the omitted year, estimated by OLS with institution and year fixed effects and standard errors clustered by institution. Count outcomes are logged. The pre-trend test is a joint F-test that all pre-2019 interaction coefficients are zero. A variant adds an indicator for institutions that did not require test scores (IPEDS ADMCON7 codes 3 and 5), since test-optional policies spread across the comparison group in the same window.</p>
+      </section>
+      <section id="m-fc">
+        <h3>Forecasts</h3>
+        <p>Four models on log levels: naive (last value), random walk with drift, damped additive trend (ETS A,Ad,N), and a linear trend. Each is scored by rolling-origin backtest from a six-year training window, one and two years ahead. The model with the lowest mean of those two errors is used, a rule set before looking at the forecasts. Intervals come from each model's own error variance and assume errors resemble the past. They do not cover policy shocks, reporting changes, or a reversal of the 2023 jump.</p>
+      </section>
+      <section id="m-limits">
+        <h3>Limitations</h3>
+        <ul>
+          <li>Fall 2023 is provisional and supplies most of the application surge. A revision would move the headline numbers.</li>
+          <li>Applications count forms submitted, not applicants. Joining the Common App or adopting fee waivers raises counts without more students deciding to apply, and several HBCUs did both in this window.</li>
+          <li>Reporting is noisy at the institution level: <span class="hb-num" data-draw="m-anom" data-source="anomaly_count">—</span> HBCU institution-years show an application swing above 40% that reverses the next year. They are kept in the main estimates and dropped in a robustness check.</li>
+          <li>Matching on observables cannot rule out differences in unobserved trends; the event study is descriptive, not causal.</li>
+        </ul>
+      </section>
+      <section id="m-repro">
+        <h3>Reproduce</h3>
+        <p>The pipeline downloads the IPEDS files, builds the panel, runs every estimate and writes the datasets behind this page. Each dataset's code is shown under Sources.</p>
+        <pre>pip install -e .[dev]
+PYTHONPATH=src python -m hbcu.run      # download, build panel, estimate
+PYTHONPATH=src python -m hbcu.export   # write report datasets
+pytest                                 # unit tests</pre>
+      </section>
+    </div>
+  </details>
+</div>
+
+<script>
+window.HB = (() => {
+  const GROUPS = ['HBCU', 'Matched peers', 'All non-HBCU 4-year'];
+  const color = (i) => dash.colors[i % dash.colors.length];
+  const fmt = {
+    pctS: d3.format('+.0%'), pct1S: d3.format('+.1%'), pct: d3.format('.0%'), pct1: d3.format('.1%'),
+    int: d3.format(','), si: d3.format('.3~s'), dec2: d3.format('.2f'), dec2S: d3.format('+.2f'), dec3: d3.format('.3f'),
+  };
+  const ctx = document.createElement('canvas').getContext('2d');
+  const textW = (s) => { ctx.font = '12px sans-serif'; return ctx.measureText(String(s)).width; };
+
+  function get(el, ...ids) {
+    const ds = ids.map((id) => dash.data(id));
+    if (ds.some((d) => d.status === 'error' || d.status === 'missing')) {
+      el.classList.remove('dash-skeleton');
+      el.replaceChildren(document.createTextNode('This part did not load. Reload the page to try again.'));
+      return null;
+    }
+    if (ds.some((d) => d.status !== 'ok')) return null;
+    el.classList.remove('dash-skeleton');
+    return ds.map((d) => d.data);
+  }
+
+  function setText(el, ids, fn) {
+    const d = ids.map((id) => dash.data(id));
+    if (d.some((x) => x.status !== 'ok')) { el.textContent = '—'; return; }
+    const v = fn(...d.map((x) => x.data));
+    el.textContent = v == null ? '—' : v;
+  }
+
+  function tooltip(el) {
+    const t = document.createElement('div');
+    t.className = 'hb-tip';
+    t.hidden = true;
+    el.appendChild(t);
+    return {
+      show(x, y, title, rows) {
+        t.replaceChildren();
+        const h = document.createElement('b'); h.textContent = title; t.appendChild(h);
+        rows.forEach((r) => {
+          const row = document.createElement('div'); row.className = 'hb-tr';
+          const k = document.createElement('span'); k.className = 'hb-tk';
+          if (r.color) { const sw = document.createElement('i'); sw.className = 'hb-sw'; sw.style.background = r.color; k.appendChild(sw); }
+          k.appendChild(document.createTextNode(r.k));
+          const v = document.createElement('span'); v.textContent = r.v;
+          row.append(k, v); t.appendChild(row);
+        });
+        t.hidden = false;
+        const W = el.clientWidth, tw = t.offsetWidth;
+        t.style.left = Math.max(0, Math.min(W - tw, x + 14 > W - tw ? x - tw - 14 : x + 14)) + 'px';
+        t.style.top = Math.max(0, y - 10) + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  }
+
+  function yearTicks(xs, W) {
+    const max = W < 420 ? 4 : W < 640 ? 6 : 10;
+    const step = Math.ceil(xs.length / max);
+    const last = xs[xs.length - 1];
+    return xs.filter((x, i) => (last - x) % step === 0);
+  }
+
+  // o: {series:[{label,color,values:[{x,y}],dashed}], bands:[{color,opacity,values:[{x,lo,hi}]}], yFmt, tipFmt, refY, vline, height, aria, zero}
+  function lineChart(el, o) {
+    el.replaceChildren();
+    const W = Math.max(240, el.clientWidth), H = o.height || 220;
+    const all = o.series.flatMap((s) => s.values).filter((d) => d.y != null);
+    const xs = [...new Set(all.map((d) => d.x).concat((o.bands || []).flatMap((b) => b.values.map((v) => v.x))))].sort((a, b) => a - b);
+    let lo = d3.min(all, (d) => d.y), hi = d3.max(all, (d) => d.y);
+    (o.bands || []).forEach((b) => b.values.forEach((v) => { lo = Math.min(lo, v.lo); hi = Math.max(hi, v.hi); }));
+    if (o.refY != null) { lo = Math.min(lo, o.refY); hi = Math.max(hi, o.refY); }
+    if (o.zero) lo = Math.min(0, lo);
+    const y = d3.scaleLinear().domain([lo, hi]).nice(5);
+    const ticks = y.ticks(5);
+    const m = { t: 10, r: 14, b: 26, l: Math.ceil(d3.max(ticks, (t) => textW(o.yFmt(t)))) + 12 };
+    y.range([H - m.b, m.t]);
+    const x = d3.scaleLinear().domain(d3.extent(xs)).range([m.l, W - m.r]);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', o.aria);
+    svg.append('g').attr('class', 'hb-grid').selectAll('line').data(ticks).join('line')
+      .attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+    svg.append('g').attr('class', 'hb-axis').attr('transform', `translate(${m.l},0)`)
+      .call(d3.axisLeft(y).tickValues(ticks).tickFormat(o.yFmt).tickSize(0).tickPadding(8)).call((g) => g.select('.domain').remove());
+    svg.append('g').attr('class', 'hb-axis').attr('transform', `translate(0,${H - m.b})`)
+      .call(d3.axisBottom(x).tickValues(yearTicks(xs, W)).tickFormat(d3.format('d')).tickSize(0).tickPadding(9)).call((g) => g.select('.domain').remove());
+    if (o.refY != null) svg.append('line').attr('class', 'hb-ref').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(o.refY)).attr('y2', y(o.refY));
+    if (o.vline != null) svg.append('line').attr('class', 'hb-ref').attr('x1', x(o.vline)).attr('x2', x(o.vline)).attr('y1', m.t).attr('y2', H - m.b);
+    (o.bands || []).forEach((b) => {
+      svg.append('path').datum(b.values).attr('fill', b.color).attr('fill-opacity', b.opacity).attr('stroke', 'none')
+        .attr('d', d3.area().x((d) => x(d.x)).y0((d) => y(d.lo)).y1((d) => y(d.hi)));
+    });
+    o.series.forEach((s) => {
+      svg.append('path').datum(s.values.filter((d) => d.y != null)).attr('fill', 'none').style('stroke', s.color)
+        .attr('stroke-width', 2).attr('stroke-linejoin', 'round').attr('stroke-dasharray', s.dashed ? '5 4' : null)
+        .attr('d', d3.line().x((d) => x(d.x)).y((d) => y(d.y)));
+      const last = s.values.filter((d) => d.y != null).at(-1);
+      if (last && !s.noDot) svg.append('circle').attr('cx', x(last.x)).attr('cy', y(last.y)).attr('r', 4)
+        .style('fill', s.color).style('stroke', 'var(--color-bg)').attr('stroke-width', 2);
+    });
+    const cross = svg.append('line').attr('class', 'hb-cross').attr('y1', m.t).attr('y2', H - m.b).style('opacity', 0);
+    const dots = svg.append('g');
+    const tip = tooltip(el);
+    svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b)
+      .attr('fill', 'transparent').style('cursor', 'crosshair')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev);
+        const xv = xs.reduce((a, b) => (Math.abs(x(b) - px) < Math.abs(x(a) - px) ? b : a));
+        cross.attr('x1', x(xv)).attr('x2', x(xv)).style('opacity', 1);
+        const rows = [];
+        const pts = [];
+        o.series.forEach((s) => {
+          const d = s.values.find((v) => v.x === xv && v.y != null);
+          if (d) { rows.push({ k: s.label, v: (o.tipFmt || o.yFmt)(d.y), color: s.color }); pts.push({ cx: x(xv), cy: y(d.y), c: s.color }); }
+        });
+        (o.bands || []).forEach((b) => {
+          const d = b.values.find((v) => v.x === xv);
+          if (d && b.label) rows.push({ k: b.label, v: `${(o.tipFmt || o.yFmt)(d.lo)} – ${(o.tipFmt || o.yFmt)(d.hi)}` });
+        });
+        dots.selectAll('circle').data(pts).join('circle').attr('cx', (d) => d.cx).attr('cy', (d) => d.cy).attr('r', 4)
+          .style('fill', (d) => d.c).style('stroke', 'var(--color-bg)').attr('stroke-width', 2);
+        tip.show(x(xv), d3.min(pts, (p) => p.cy) ?? m.t, String(xv), rows);
+      })
+      .on('pointerleave', () => { cross.style('opacity', 0); dots.selectAll('circle').remove(); tip.hide(); });
+  }
+
+  return { GROUPS, color, fmt, get, setText, tooltip, lineChart, textW, yearTicks };
+})();
+
+dash.calc('headline', {
+  inputs: ['funnel'],
+  title: 'Change from fall 2019 to fall 2023, by group',
+  description: 'Proportional change in pooled applications and first-time enrollment, and pooled admit rate and yield in 2019 and 2023.',
+  fn: (funnel) => {
+    const out = [];
+    d3.group(funnel, (r) => r.group).forEach((rows, group) => {
+      const at = (y) => rows.find((r) => +r.year === y);
+      const a = at(2019), b = at(2023), c = at(2022);
+      if (!a || !b || !c) return;
+      out.push({
+        group,
+        apps_chg: b.apps / a.apps - 1,
+        enrolled_chg: b.enrolled / a.enrolled - 1,
+        apps_chg_2022: c.apps / a.apps - 1,
+        apps_yoy_2023: b.apps / c.apps - 1,
+        admit_rate_2019: a.admit_rate, admit_rate_2023: b.admit_rate,
+        yield_2019: a.yield_rate, yield_2023: b.yield_rate,
+      });
+    });
+    return out;
+  },
+});
+
+dash.calc('anomaly_count', {
+  inputs: ['anomalies'],
+  title: 'Flagged HBCU institution-years',
+  description: 'Number of HBCU institution-years with a reversing application swing above 40%.',
+  fn: (anomalies) => anomalies.length,
+});
+</script>
+
+<script>
+(() => {
+  const { fmt, setText } = HB;
+  const h = (field, group, f) => (el) => setText(el, ['headline'], (rows) => {
+    const r = rows.find((x) => x.group === group); return r ? f(r[field]) : null;
+  });
+  const marks = [
+    ['h-apps-hbcu', 'apps_chg', 'HBCU', fmt.pctS], ['h-apps-peer', 'apps_chg', 'Matched peers', fmt.pctS],
+    ['h-enr-hbcu', 'enrolled_chg', 'HBCU', fmt.pctS], ['h-enr-peer', 'enrolled_chg', 'Matched peers', fmt.pct1S],
+    ['h-apps-22', 'apps_chg_2022', 'HBCU', fmt.pct], ['h-apps-yoy', 'apps_yoy_2023', 'HBCU', fmt.pct],
+    ['t-apps', 'apps_chg', 'HBCU', fmt.pctS], ['t-apps-p', 'apps_chg', 'Matched peers', fmt.pctS], ['t-apps-a', 'apps_chg', 'All non-HBCU 4-year', fmt.pctS],
+    ['t-enr', 'enrolled_chg', 'HBCU', fmt.pctS], ['t-enr-p', 'enrolled_chg', 'Matched peers', fmt.pct1S], ['t-enr-a', 'enrolled_chg', 'All non-HBCU 4-year', fmt.pct1S],
+    ['t-ar', 'admit_rate_2023', 'HBCU', fmt.pct1], ['t-ar-19', 'admit_rate_2019', 'HBCU', fmt.pct1], ['t-ar-p', 'admit_rate_2023', 'Matched peers', fmt.pct1],
+    ['t-yd', 'yield_2023', 'HBCU', fmt.pct1], ['t-yd-19', 'yield_2019', 'HBCU', fmt.pct1], ['t-yd-p', 'yield_2023', 'Matched peers', fmt.pct1],
+  ];
+  marks.forEach(([name, field, group, f]) => dash.draw(name, h(field, group, f)));
+
+  const sum = (row, f) => (el) => setText(el, ['summary'], (rows) => (rows[row] ? f(rows[row].value) : null));
+  [['n-hbcu', 8, fmt.int], ['c-n-grow', 7, fmt.int], ['c-n', 8, fmt.int], ['c-med-h', 0, fmt.pct], ['c-med-p', 1, fmt.pct1],
+   ['c-med-a', 2, fmt.pct], ['c-top5', 6, fmt.pct], ['m-nall', 9, fmt.int], ['m-n4', 10, fmt.int]]
+    .forEach(([name, row, f]) => dash.draw(name, sum(row, f)));
+
+  const es = (outcome, field, f) => (el) => setText(el, ['event_study'], (rows) => {
+    const r = rows.find((x) => x.outcome === outcome && x.spec === 'peers' && +x.year === 2023); return r ? f(r[field]) : null;
+  });
+  dash.draw('es-enr', es('enrolled', 'coef', fmt.dec2));
+  dash.draw('es-enr-lo', es('enrolled', 'lo', fmt.dec2));
+  dash.draw('es-enr-hi', es('enrolled', 'hi', fmt.dec2));
+  dash.draw('es-apps', es('apps', 'coef', fmt.dec2));
+  dash.draw('es-apps-p', es('apps', 'pretrend_p', fmt.dec3));
+
+  const enr = (year, field, f) => (el) => setText(el, ['enrollment'], (rows) => {
+    const r = rows.find((x) => x.group === 'HBCU' && +x.year === year); return r ? f(r[field]) : null;
+  });
+  dash.draw('e-n', enr(2023, 'n_inst', fmt.int));
+  dash.draw('e-23', enr(2023, 'enroll_total', fmt.int));
+  dash.draw('e-19', enr(2019, 'enroll_total', fmt.int));
+  dash.draw('e-10', enr(2010, 'enroll_total', fmt.int));
+  dash.draw('m-anom', (el) => setText(el, ['anomaly_count'], (n) => fmt.int(n)));
+
+  // legend swatches take the series colors
+  dash.onData(() => {
+    document.querySelectorAll('.hb-sw[data-series]').forEach((sw) => { sw.style.background = HB.color(+sw.dataset.series); });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { GROUPS, color, fmt, get, lineChart } = HB;
+  const series = (rows, field) => GROUPS.map((g, i) => ({
+    label: g === 'HBCU' ? 'HBCUs' : g, color: color(i),
+    values: rows.filter((r) => r.group === g).map((r) => ({ x: +r.year, y: r[field] })).sort((a, b) => a.x - b.x),
+  }));
+  const idxFmt = d3.format('.0f');
+  const defs = [
+    ['c-apps', 'apps_idx', idxFmt, 100, 'Applications indexed to 2019 = 100 for HBCUs, matched peers and all non-HBCU 4-year institutions, 2014 to 2023'],
+    ['c-enrolled', 'enrolled_idx', idxFmt, 100, 'First-time enrollment indexed to 2019 = 100 by group, 2014 to 2023'],
+    ['c-admit', 'admit_rate', fmt.pct, null, 'Pooled admit rate by group, 2014 to 2023'],
+    ['c-yield', 'yield_rate', fmt.pct, null, 'Pooled yield by group, 2014 to 2023'],
+  ];
+  defs.forEach(([name, field, f, ref, aria]) => dash.draw(name, (el) => {
+    const d = get(el, 'funnel'); if (!d) return;
+    lineChart(el, { series: series(d[0], field), yFmt: f, tipFmt: field.endsWith('rate') ? fmt.pct1 : idxFmt, refY: ref, aria });
+  }));
+
+  dash.draw('c-enroll', (el) => {
+    const d = get(el, 'enrollment'); if (!d) return;
+    const s = [['HBCU', 0, 'HBCUs'], ['All non-HBCU 4-year', 2, 'All non-HBCU 4-year']].map(([g, i, label]) => ({
+      label, color: color(i), values: d[0].filter((r) => r.group === g).map((r) => ({ x: +r.year, y: r.enroll_total_idx })).sort((a, b) => a.x - b.x),
+    }));
+    lineChart(el, { series: s, yFmt: idxFmt, tipFmt: d3.format('.1f'), refY: 100, aria: 'Total fall enrollment indexed to 2019 = 100, HBCUs and all non-HBCU 4-year institutions, 2010 to 2023' });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { color, fmt, get, textW } = HB;
+  const period = document.getElementById('dec-period');
+  if (period) period.addEventListener('change', () => dash.draw('c-decomp'));
+  const COMPONENTS = ['Applications', 'Admit rate', 'Yield', 'First-time enrolled'];
+
+  dash.draw('c-decomp', (el) => {
+    const d = get(el, 'decomposition'); if (!d) return;
+    const p = (document.getElementById('dec-period') || {}).value || '2019-2023';
+    const rows = d[0].filter((r) => r.period === p);
+    el.replaceChildren();
+    const W = Math.max(260, el.clientWidth);
+    const groups = [['HBCU', 0], ['Matched peers', 1]];
+    const bh = 12, gap = 2, rowH = groups.length * (bh + gap) + 18;
+    const m = { t: 8, r: 54, b: 24, l: Math.ceil(d3.max(COMPONENTS, textW)) + 16 };
+    const H = m.t + m.b + COMPONENTS.length * rowH;
+    const ext = d3.max(rows, (r) => Math.abs(r.log_change * 100)) || 1;
+    const x = d3.scaleLinear().domain([-ext, ext]).nice().range([m.l + 40, W - m.r]);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', `Log-point decomposition of first-time enrollment change, ${p}, HBCUs and matched peers`);
+    svg.append('g').attr('class', 'hb-grid').selectAll('line').data(x.ticks(5)).join('line')
+      .attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', H - m.b);
+    svg.append('g').attr('class', 'hb-axis').attr('transform', `translate(0,${H - m.b})`)
+      .call(d3.axisBottom(x).ticks(W < 420 ? 4 : 6).tickFormat(d3.format('+.0f')).tickSize(0).tickPadding(8)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('class', 'hb-ref').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b);
+    const tip = HB.tooltip(el);
+    COMPONENTS.forEach((c, ci) => {
+      const y0 = m.t + ci * rowH;
+      svg.append('text').attr('class', ci === 3 ? 'hb-lbl' : 'hb-lbl hb-soft').attr('x', 0).attr('y', y0 + rowH / 2 - 2)
+        .attr('dominant-baseline', 'middle').style('font-weight', ci === 3 ? 600 : null).text(c);
+      groups.forEach(([g, gi], k) => {
+        const r = rows.find((q) => q.group === g && q.component === c); if (!r) return;
+        const v = r.log_change * 100;
+        const yy = y0 + 4 + k * (bh + gap);
+        const x0 = x(Math.min(0, v)), w = Math.max(2, Math.abs(x(v) - x(0)));
+        svg.append('path').style('fill', color(gi))
+          .attr('d', v >= 0
+            ? `M${x0},${yy}h${w - 4}a4,4 0 0 1 4,4v${bh - 8}a4,4 0 0 1 -4,4h${-(w - 4)}z`
+            : `M${x0 + w},${yy}h${-(w - 4)}a4,4 0 0 0 -4,4v${bh - 8}a4,4 0 0 0 4,4h${w - 4}z`);
+        svg.append('text').attr('class', 'hb-lbl hb-soft').attr('y', yy + bh / 2).attr('dominant-baseline', 'middle')
+          .attr('x', v >= 0 ? x(v) + 6 : x(v) - 6).attr('text-anchor', v >= 0 ? 'start' : 'end').text(d3.format('+.1f')(v));
+        svg.append('rect').attr('x', m.l).attr('y', yy - 1).attr('width', W - m.l).attr('height', bh + 2).attr('fill', 'transparent')
+          .on('pointermove', (ev) => {
+            const [px, py] = d3.pointer(ev, el);
+            tip.show(px, py, `${c}, ${p.replace('-', ' to ')}`, [
+              { k: g === 'HBCU' ? 'HBCUs' : g, v: `${d3.format('+.1f')(v)} log pts`, color: color(gi) },
+              { k: 'Percent change', v: fmt.pct1S(r.pct_change) },
+            ]);
+          })
+          .on('pointerleave', () => tip.hide());
+      });
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { color, fmt, get, textW, yearTicks } = HB;
+  const LABEL = { enrolled: 'First-time enrolled', apps: 'Applications', admits: 'Admits', admit_rate: 'Admit rate', yield_rate: 'Yield' };
+  const SPEC = { peers: 'Matched peers', peers_testctrl: 'Matched peers + test-policy control', all: 'All non-HBCU 4-year',
+                 drop_anomalies: 'Matched peers, without flagged HBCUs', drop_top5: 'Matched peers, without top-5 contributors' };
+  const sel = () => ({
+    outcome: (document.getElementById('es-outcome') || {}).value || 'enrolled',
+    spec: (document.getElementById('es-spec') || {}).value || 'peers',
+  });
+  document.querySelectorAll('#es-outcome, #es-spec').forEach((s) => s.addEventListener('change', () => { dash.draw('c-es'); dash.draw('es-note'); }));
+  const isRate = (o) => o === 'admit_rate' || o === 'yield_rate';
+
+  dash.draw('c-es', (el) => {
+    const d = get(el, 'event_study'); if (!d) return;
+    const { outcome, spec } = sel();
+    const rows = d[0].filter((r) => r.outcome === outcome && r.spec === spec).sort((a, b) => a.year - b.year);
+    el.replaceChildren();
+    const W = Math.max(260, el.clientWidth), H = 300;
+    const yf = isRate(outcome) ? d3.format('+.2f') : d3.format('+.2f');
+    const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (r) => r.lo)), Math.max(0, d3.max(rows, (r) => r.hi))]).nice(6);
+    const ticks = y.ticks(6);
+    const m = { t: 12, r: 14, b: 28, l: Math.ceil(d3.max(ticks, (t) => textW(yf(t)))) + 12 };
+    y.range([H - m.b, m.t]);
+    const xs = rows.map((r) => +r.year);
+    const x = d3.scalePoint().domain(xs).range([m.l, W - m.r]).padding(0.5);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', `Event-study estimates for ${LABEL[outcome]}, HBCUs relative to ${SPEC[spec]}, by year, base year 2019, with 95% intervals`);
+    svg.append('g').attr('class', 'hb-grid').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+    svg.append('g').attr('class', 'hb-axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(ticks).tickFormat(yf).tickSize(0).tickPadding(8)).call((g) => g.select('.domain').remove());
+    svg.append('g').attr('class', 'hb-axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(yearTicks(xs, W)).tickFormat(d3.format('d')).tickSize(0).tickPadding(10)).call((g) => g.select('.domain').remove());
+    svg.append('line').attr('class', 'hb-ref').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0));
+    const xb = (x(2019) + (x(2020) ?? x(2019))) / 2;
+    svg.append('line').attr('class', 'hb-ref').attr('x1', xb).attr('x2', xb).attr('y1', m.t).attr('y2', H - m.b);
+    svg.append('text').attr('class', 'hb-lbl hb-soft').attr('x', xb + 6).attr('y', m.t + 10).text('after 2019');
+    const c = color(0);
+    const g = svg.append('g');
+    g.selectAll('line.ci').data(rows).join('line').attr('class', 'ci').style('stroke', c).attr('stroke-width', 2).attr('stroke-linecap', 'round')
+      .attr('x1', (r) => x(+r.year)).attr('x2', (r) => x(+r.year)).attr('y1', (r) => y(r.lo)).attr('y2', (r) => y(r.hi));
+    g.selectAll('circle').data(rows).join('circle').attr('cx', (r) => x(+r.year)).attr('cy', (r) => y(r.coef)).attr('r', 5)
+      .style('fill', (r) => (+r.year === 2019 ? 'var(--color-bg)' : c)).style('stroke', c).attr('stroke-width', 2);
+    const tip = HB.tooltip(el);
+    const unit = isRate(outcome) ? 'proportion points' : 'log points';
+    g.selectAll('rect').data(rows).join('rect').attr('x', (r) => x(+r.year) - x.step() / 2).attr('width', x.step()).attr('y', m.t).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+      .on('pointermove', (ev, r) => {
+        const [px] = d3.pointer(ev, el);
+        tip.show(px, y(r.coef) - 20, String(r.year), +r.year === 2019
+          ? [{ k: 'Base year', v: '0 by construction' }]
+          : [{ k: 'Estimate', v: `${fmt.dec2S(r.coef)} ${unit}`, color: c }, { k: '95% CI', v: `${fmt.dec2(r.lo)} to ${fmt.dec2(r.hi)}` }, { k: 'Std. error', v: fmt.dec3(r.se) }]);
+      })
+      .on('pointerleave', () => tip.hide());
+  });
+
+  dash.draw('es-note', (el) => {
+    const d = dash.data('event_study');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const { outcome, spec } = sel();
+    const r = d.data.find((q) => q.outcome === outcome && q.spec === spec);
+    if (!r) { el.textContent = '—'; return; }
+    const unit = isRate(outcome) ? 'Proportion points' : 'Log points';
+    el.textContent = `${unit}. ${fmt.int(r.n_inst)} institutions; joint test that all pre-2019 estimates are zero: p = ${fmt.dec3(r.pretrend_p)}.`;
+  });
+
+  const ORDER = ['peers', 'peers_testctrl', 'all', 'drop_anomalies', 'drop_top5'];
+  dash.draw('robust-body', (tb) => {
+    const d = dash.data('event_study');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    const rows = d.data.filter((r) => +r.year === 2023 && (r.outcome === 'apps' || r.outcome === 'enrolled'))
+      .sort((a, b) => ORDER.indexOf(a.spec) - ORDER.indexOf(b.spec) || a.outcome.localeCompare(b.outcome));
+    rows.forEach((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = `${encodeURIComponent(r.outcome)},${encodeURIComponent(r.spec)},${r.year}`;
+      [[SPEC[r.spec], 'hb-l'], [LABEL[r.outcome], 'hb-l'], [fmt.dec2S(r.coef)], [fmt.dec2(r.lo)], [fmt.dec2(r.hi)], [fmt.dec3(r.pretrend_p)], [fmt.int(r.n_inst)]]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = v; tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { color, fmt, get } = HB;
+  dash.draw('c-contrib', (el) => {
+    const d = get(el, 'concentration'); if (!d) return;
+    const rows = [...d[0]].sort((a, b) => a.rank - b.rank);
+    const max = d3.max(rows, (r) => r.change) || 1;
+    el.replaceChildren();
+    rows.forEach((r) => {
+      const b = document.createElement('div'); b.className = 'hb-bar';
+      const top = document.createElement('div'); top.className = 'hb-bar-top';
+      const n = document.createElement('span'); n.textContent = r.name;
+      const v = document.createElement('span');
+      v.textContent = `${fmt.int(r.start)} → ${fmt.int(r.end)} · ${d3.format('+,')(r.change)} (${fmt.pct(r.share_of_total)} of total)`;
+      top.append(n, v);
+      const track = document.createElement('div'); track.className = 'hb-bar-track';
+      const fill = document.createElement('div'); fill.className = 'hb-bar-fill';
+      fill.style.width = `${Math.max(0, r.change) / max * 100}%`; fill.style.background = color(0);
+      track.appendChild(fill);
+      b.append(top, track);
+      el.appendChild(b);
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { color, fmt, get, lineChart } = HB;
+  const NAMES = { naive: 'Naive (last value)', drift: 'Random walk with drift', damped_trend: 'Damped trend (ETS)', linear_trend: 'Linear trend' };
+  const cur = () => (document.getElementById('fc-series') || {}).value || 'apps';
+  const s = document.getElementById('fc-series');
+  if (s) s.addEventListener('change', () => { dash.draw('c-fc'); dash.draw('fc-note'); dash.draw('bt-body'); });
+  const numFmt = (k) => (v) => (Math.abs(v) >= 1e5 ? d3.format('.3~s')(v) : fmt.int(Math.round(v)));
+
+  dash.draw('c-fc', (el) => {
+    const d = get(el, 'forecast'); if (!d) return;
+    const k = cur();
+    const rows = d[0].filter((r) => r.series === k).sort((a, b) => a.year - b.year);
+    const act = rows.filter((r) => r.kind === 'actual'), fc = rows.filter((r) => r.kind === 'forecast');
+    const last = act.at(-1);
+    const c = color(0);
+    const band = (lo, hi) => [{ x: +last.year, lo: last.value, hi: last.value }, ...fc.map((r) => ({ x: +r.year, lo: r[lo], hi: r[hi] }))];
+    lineChart(el, {
+      height: 300, aria: `${act[0] ? act[0].label : ''}: actual values and forecast to ${fc.at(-1)?.year} with 80% and 95% prediction intervals`,
+      series: [
+        { label: 'Actual', color: c, values: act.map((r) => ({ x: +r.year, y: r.value })) },
+        { label: 'Forecast', color: c, dashed: true, values: [{ x: +last.year, y: last.value }, ...fc.map((r) => ({ x: +r.year, y: r.value }))] },
+      ],
+      bands: [
+        { color: c, opacity: 0.12, values: band('lo95', 'hi95'), label: '95% interval' },
+        { color: c, opacity: 0.22, values: band('lo80', 'hi80'), label: '80% interval' },
+      ],
+      yFmt: numFmt(k), tipFmt: (v) => fmt.int(Math.round(v)), vline: +last.year,
+    });
+  });
+
+  dash.draw('fc-note', (el) => {
+    const d = dash.data('forecast');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const k = cur();
+    const rows = d.data.filter((r) => r.series === k);
+    const end = rows.filter((r) => r.kind === 'forecast').sort((a, b) => b.year - a.year)[0];
+    const last = rows.filter((r) => r.kind === 'actual').sort((a, b) => b.year - a.year)[0];
+    if (!end || !last) { el.textContent = '—'; return; }
+    el.textContent = `${end.label}: ${fmt.int(Math.round(last.value))} in fall ${last.year}. The ${NAMES[end.model].toLowerCase()} model, best in the backtest, puts fall ${end.year} at ${fmt.int(Math.round(end.value))}, with an 80% interval of ${fmt.int(Math.round(end.lo80))} to ${fmt.int(Math.round(end.hi80))} and a 95% interval of ${fmt.int(Math.round(end.lo95))} to ${fmt.int(Math.round(end.hi95))}.`;
+  });
+
+  dash.draw('bt-body', (tb) => {
+    const d = dash.data('backtest');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    const k = cur();
+    d.data.filter((r) => r.series === k).sort((a, b) => a.model.localeCompare(b.model) || a.h - b.h).forEach((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = `${encodeURIComponent(r.series)},${encodeURIComponent(r.model)},${r.h}`;
+      [[NAMES[r.model], 'hb-l'], [String(r.h)], [`${d3.format('.1f')(r.mape)}%`], [String(r.n_forecasts)], [r.chosen ? 'Yes' : '', r.chosen ? 'hb-l hb-chosen' : 'hb-l']]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = v; tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const { fmt } = HB;
+  window.HBsort = window.HBsort || { key: 'growth_19_23', dir: -1 };
+  const ths = document.querySelectorAll('#inst-table th[data-sort]');
+  const apply = (th) => {
+    const k = th.dataset.sort;
+    window.HBsort = { key: k, dir: window.HBsort.key === k ? -window.HBsort.dir : (['name', 'state', 'sector_label'].includes(k) ? 1 : -1) };
+    ths.forEach((t) => t.setAttribute('aria-sort', t === th ? (window.HBsort.dir > 0 ? 'ascending' : 'descending') : 'none'));
+    dash.draw('inst-body');
+  };
+  ths.forEach((th) => {
+    th.addEventListener('click', () => apply(th));
+    th.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); apply(th); } });
+  });
+
+  dash.draw('inst-body', (tb) => {
+    const d = dash.data('institutions');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    const { key, dir } = window.HBsort;
+    const rows = [...d.data].sort((a, b) => {
+      const x = a[key], y = b[key];
+      if (x == null) return 1; if (y == null) return -1;
+      return (typeof x === 'string' ? x.localeCompare(y) : x - y) * dir;
+    });
+    const f = (v, g) => (v == null ? '—' : g(v));
+    rows.forEach((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = String(r.unitid);
+      [[r.name, 'hb-l'], [r.state, 'hb-l'], [r.sector_label, 'hb-l'], [f(r.apps_2019, fmt.int)], [f(r.apps_2023, fmt.int)], [f(r.growth_19_23, fmt.pctS)],
+       [f(r.admit_rate, fmt.pct1)], [f(r.yield_rate, fmt.pct1)], [f(r.enrolled, fmt.int)], [f(r.enroll_total, fmt.int)]]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = v; tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+  });
+
+  const LABELS = { log_apps_2019: 'Log applications, 2019', admit_rate_2019: 'Admit rate, 2019', yield_rate_2019: 'Yield, 2019',
+                   log_enroll_2019: 'Log total enrollment, 2019', apps_growth_14_19: 'Log application growth, 2014–19' };
+  dash.draw('bal-body', (tb) => {
+    const d = dash.data('balance');
+    tb.replaceChildren();
+    if (d.status !== 'ok') return;
+    d.data.forEach((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = encodeURIComponent(r.feature);
+      [[LABELS[r.feature] || r.feature, 'hb-l'], [fmt.dec2(r.hbcu_mean)], [fmt.dec2(r.peer_mean)], [fmt.dec2(r.all_nonhbcu_mean)], [fmt.dec2S(r.smd_before)], [fmt.dec2S(r.smd_after)]]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = v; tr.appendChild(td); });
+      tb.appendChild(tr);
+    });
+  });
+})();
+</script>

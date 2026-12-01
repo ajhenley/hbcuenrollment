@@ -1,0 +1,5585 @@
+{
+ "meta": {
+  "adm_years": [
+   2014,
+   2023
+  ],
+  "ef_years": [
+   2010,
+   2023
+  ],
+  "n_hbcu_all": 105,
+  "n_hbcu_4yr": 94,
+  "n_hbcu_funnel": 58,
+  "n_peers": 129,
+  "n_nonhbcu_funnel": 1351,
+  "n_hbcu_enroll": 87,
+  "n_nonhbcu_enroll": 2120
+ },
+ "pooled": [
+  {
+   "year": 2014,
+   "apps": 276473.0,
+   "admits": 136960.0,
+   "enrolled": 33602.0,
+   "admit_rate": 0.4953829126,
+   "yield_rate": 0.2453417056,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.5203544339,
+   "median_yield_rate": 0.2341697706,
+   "apps_idx": 78.693027373,
+   "admits_idx": 65.8816285692,
+   "enrolled_idx": 88.7697144216
+  },
+  {
+   "year": 2015,
+   "apps": 273463.0,
+   "admits": 152828.0,
+   "enrolled": 36300.0,
+   "admit_rate": 0.5588617107,
+   "yield_rate": 0.2375219201,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.5756059277,
+   "median_yield_rate": 0.2265198821,
+   "apps_idx": 77.8362854402,
+   "admits_idx": 73.5145847764,
+   "enrolled_idx": 95.8972868729
+  },
+  {
+   "year": 2016,
+   "apps": 332099.0,
+   "admits": 177492.0,
+   "enrolled": 37943.0,
+   "admit_rate": 0.5344550872,
+   "yield_rate": 0.2137730151,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.5164217033,
+   "median_yield_rate": 0.2053158681,
+   "apps_idx": 94.5259598498,
+   "admits_idx": 85.3786654352,
+   "enrolled_idx": 100.2377618683
+  },
+  {
+   "year": 2017,
+   "apps": 340800.0,
+   "admits": 189426.0,
+   "enrolled": 40301.0,
+   "admit_rate": 0.5558274648,
+   "yield_rate": 0.2127532651,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.5358552067,
+   "median_yield_rate": 0.2097819406,
+   "apps_idx": 97.0025417626,
+   "admits_idx": 91.1192565227,
+   "enrolled_idx": 106.4671228172
+  },
+  {
+   "year": 2018,
+   "apps": 374273.0,
+   "admits": 211734.0,
+   "enrolled": 38854.0,
+   "admit_rate": 0.5657207439,
+   "yield_rate": 0.1835038303,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.5858524111,
+   "median_yield_rate": 0.1795034575,
+   "apps_idx": 106.530024393,
+   "admits_idx": 101.850034634,
+   "enrolled_idx": 102.644440335
+  },
+  {
+   "year": 2019,
+   "apps": 351331.0,
+   "admits": 207888.0,
+   "enrolled": 37853.0,
+   "admit_rate": 0.5917155048,
+   "yield_rate": 0.182083622,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.6470266957,
+   "median_yield_rate": 0.1840266832,
+   "apps_idx": 100.0,
+   "admits_idx": 100.0,
+   "enrolled_idx": 100.0
+  },
+  {
+   "year": 2020,
+   "apps": 368549.0,
+   "admits": 239658.0,
+   "enrolled": 36724.0,
+   "admit_rate": 0.6502744547,
+   "yield_rate": 0.1532350266,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.7160372141,
+   "median_yield_rate": 0.158588234,
+   "apps_idx": 104.9007915612,
+   "admits_idx": 115.2822673747,
+   "enrolled_idx": 97.0174094524
+  },
+  {
+   "year": 2021,
+   "apps": 348603.0,
+   "admits": 226466.0,
+   "enrolled": 40147.0,
+   "admit_rate": 0.6496387008,
+   "yield_rate": 0.1772760591,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.7205316212,
+   "median_yield_rate": 0.1755586681,
+   "apps_idx": 99.2235242549,
+   "admits_idx": 108.9365427538,
+   "enrolled_idx": 106.0602858426
+  },
+  {
+   "year": 2022,
+   "apps": 396050.0,
+   "admits": 259111.0,
+   "enrolled": 43220.0,
+   "admit_rate": 0.6542381012,
+   "yield_rate": 0.1668011007,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.7045204593,
+   "median_yield_rate": 0.1504565281,
+   "apps_idx": 112.7284526558,
+   "admits_idx": 124.6397098438,
+   "enrolled_idx": 114.1785327451
+  },
+  {
+   "year": 2023,
+   "apps": 502421.0,
+   "admits": 299846.0,
+   "enrolled": 44304.0,
+   "admit_rate": 0.5968022833,
+   "yield_rate": 0.147755848,
+   "n_inst": 58,
+   "group": "HBCU",
+   "median_admit_rate": 0.6542469547,
+   "median_yield_rate": 0.1630290257,
+   "apps_idx": 143.0050294452,
+   "admits_idx": 144.2343954437,
+   "enrolled_idx": 117.0422423586
+  },
+  {
+   "year": 2014,
+   "apps": 538356.0,
+   "admits": 341065.0,
+   "enrolled": 91439.0,
+   "admit_rate": 0.6335306006,
+   "yield_rate": 0.2680984563,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.691463741,
+   "median_yield_rate": 0.2658037892,
+   "apps_idx": 80.8234335051,
+   "admits_idx": 81.0586957503,
+   "enrolled_idx": 103.7476173187
+  },
+  {
+   "year": 2015,
+   "apps": 564812.0,
+   "admits": 351878.0,
+   "enrolled": 90490.0,
+   "admit_rate": 0.6230002195,
+   "yield_rate": 0.257162994,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.6763686036,
+   "median_yield_rate": 0.251396648,
+   "apps_idx": 84.7952751059,
+   "admits_idx": 83.6285509895,
+   "enrolled_idx": 102.6708722883
+  },
+  {
+   "year": 2016,
+   "apps": 587673.0,
+   "admits": 362229.0,
+   "enrolled": 90174.0,
+   "admit_rate": 0.6163784962,
+   "yield_rate": 0.2489419677,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.667846447,
+   "median_yield_rate": 0.2432432432,
+   "apps_idx": 88.2273990413,
+   "admits_idx": 86.0886056996,
+   "enrolled_idx": 102.3123354815
+  },
+  {
+   "year": 2017,
+   "apps": 612228.0,
+   "admits": 383490.0,
+   "enrolled": 90774.0,
+   "admit_rate": 0.6263842882,
+   "yield_rate": 0.2367049988,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.6765523633,
+   "median_yield_rate": 0.2421016484,
+   "apps_idx": 91.9138433453,
+   "admits_idx": 91.1415690068,
+   "enrolled_idx": 102.9931015703
+  },
+  {
+   "year": 2018,
+   "apps": 648769.0,
+   "admits": 405921.0,
+   "enrolled": 90931.0,
+   "admit_rate": 0.6256787855,
+   "yield_rate": 0.2240115688,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.6837899543,
+   "median_yield_rate": 0.2243083004,
+   "apps_idx": 97.3997468807,
+   "admits_idx": 96.4725985888,
+   "enrolled_idx": 103.1712353635
+  },
+  {
+   "year": 2019,
+   "apps": 666089.0,
+   "admits": 420763.0,
+   "enrolled": 88136.0,
+   "admit_rate": 0.631691861,
+   "yield_rate": 0.2094670872,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.6739035566,
+   "median_yield_rate": 0.2142262895,
+   "apps_idx": 100.0,
+   "admits_idx": 100.0,
+   "enrolled_idx": 100.0
+  },
+  {
+   "year": 2020,
+   "apps": 642951.0,
+   "admits": 443490.0,
+   "enrolled": 81979.0,
+   "admit_rate": 0.6897726265,
+   "yield_rate": 0.1848497148,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.7382614213,
+   "median_yield_rate": 0.19199874,
+   "apps_idx": 96.5262900303,
+   "admits_idx": 105.4013779729,
+   "enrolled_idx": 93.0142053191
+  },
+  {
+   "year": 2021,
+   "apps": 606270.0,
+   "admits": 441076.0,
+   "enrolled": 81452.0,
+   "admit_rate": 0.7275240404,
+   "yield_rate": 0.1846665881,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.7964661582,
+   "median_yield_rate": 0.1791447284,
+   "apps_idx": 91.0193682826,
+   "admits_idx": 104.8276583255,
+   "enrolled_idx": 92.4162657711
+  },
+  {
+   "year": 2022,
+   "apps": 678542.0,
+   "admits": 484820.0,
+   "enrolled": 83380.0,
+   "admit_rate": 0.7145025658,
+   "yield_rate": 0.1719813539,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.7896296296,
+   "median_yield_rate": 0.1704326502,
+   "apps_idx": 101.8695699824,
+   "admits_idx": 115.2240097157,
+   "enrolled_idx": 94.6037941363
+  },
+  {
+   "year": 2023,
+   "apps": 705818.0,
+   "admits": 512885.0,
+   "enrolled": 85709.0,
+   "admit_rate": 0.7266533299,
+   "yield_rate": 0.1671115357,
+   "n_inst": 129,
+   "group": "Matched peers",
+   "median_admit_rate": 0.799570947,
+   "median_yield_rate": 0.1721778791,
+   "apps_idx": 105.9645182551,
+   "admits_idx": 121.8940353596,
+   "enrolled_idx": 97.2463011709
+  },
+  {
+   "year": 2014,
+   "apps": 8655417.0,
+   "admits": 4796542.0,
+   "enrolled": 1384725.0,
+   "admit_rate": 0.5541664833,
+   "yield_rate": 0.2886923538,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.6872586873,
+   "median_yield_rate": 0.3203230148,
+   "apps_idx": 82.6258322207,
+   "admits_idx": 81.8697441843,
+   "enrolled_idx": 94.604103969
+  },
+  {
+   "year": 2015,
+   "apps": 9017367.0,
+   "admits": 4955590.0,
+   "enrolled": 1407243.0,
+   "admit_rate": 0.5495606423,
+   "yield_rate": 0.2839708289,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.6828465652,
+   "median_yield_rate": 0.3066485753,
+   "apps_idx": 86.0810580026,
+   "admits_idx": 84.5844538799,
+   "enrolled_idx": 96.1425287199
+  },
+  {
+   "year": 2016,
+   "apps": 9418542.0,
+   "admits": 5199846.0,
+   "enrolled": 1421534.0,
+   "admit_rate": 0.5520860872,
+   "yield_rate": 0.2733800193,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.6816961889,
+   "median_yield_rate": 0.294344473,
+   "apps_idx": 89.9107311705,
+   "admits_idx": 88.7535357384,
+   "enrolled_idx": 97.1188866609
+  },
+  {
+   "year": 2017,
+   "apps": 9656602.0,
+   "admits": 5390972.0,
+   "enrolled": 1449260.0,
+   "admit_rate": 0.5582680119,
+   "yield_rate": 0.268830927,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.6949685535,
+   "median_yield_rate": 0.2866946245,
+   "apps_idx": 92.1832855278,
+   "admits_idx": 92.0157685567,
+   "enrolled_idx": 99.0131208133
+  },
+  {
+   "year": 2018,
+   "apps": 10233378.0,
+   "admits": 5641188.0,
+   "enrolled": 1478508.0,
+   "admit_rate": 0.5512537502,
+   "yield_rate": 0.262091602,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.6951807229,
+   "median_yield_rate": 0.2780074433,
+   "apps_idx": 97.6892706242,
+   "admits_idx": 96.2865786342,
+   "enrolled_idx": 101.0113376671
+  },
+  {
+   "year": 2019,
+   "apps": 10475437.0,
+   "admits": 5858748.0,
+   "enrolled": 1463705.0,
+   "admit_rate": 0.5592843525,
+   "yield_rate": 0.2498323874,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.7177203918,
+   "median_yield_rate": 0.2621431774,
+   "apps_idx": 100.0,
+   "admits_idx": 100.0,
+   "enrolled_idx": 100.0
+  },
+  {
+   "year": 2020,
+   "apps": 10491642.0,
+   "admits": 6281524.0,
+   "enrolled": 1408108.0,
+   "admit_rate": 0.5987169597,
+   "yield_rate": 0.2241666194,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.7461786002,
+   "median_yield_rate": 0.2333965844,
+   "apps_idx": 100.154695217,
+   "admits_idx": 107.2161492524,
+   "enrolled_idx": 96.2016253275
+  },
+  {
+   "year": 2021,
+   "apps": 11175644.0,
+   "admits": 6634800.0,
+   "enrolled": 1462763.0,
+   "admit_rate": 0.5936839076,
+   "yield_rate": 0.2204682884,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.7767705382,
+   "median_yield_rate": 0.2293243622,
+   "apps_idx": 106.6842748422,
+   "admits_idx": 113.2460382321,
+   "enrolled_idx": 99.9356427695
+  },
+  {
+   "year": 2022,
+   "apps": 12023783.0,
+   "admits": 6945373.0,
+   "enrolled": 1488739.0,
+   "admit_rate": 0.5776362564,
+   "yield_rate": 0.2143497549,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.773006135,
+   "median_yield_rate": 0.2192013594,
+   "apps_idx": 114.780729434,
+   "admits_idx": 118.5470513495,
+   "enrolled_idx": 101.7103173112
+  },
+  {
+   "year": 2023,
+   "apps": 12684234.0,
+   "admits": 7335459.0,
+   "enrolled": 1519032.0,
+   "admit_rate": 0.5783131248,
+   "yield_rate": 0.2070807021,
+   "n_inst": 1351,
+   "group": "All non-HBCU 4-year",
+   "median_admit_rate": 0.7703488372,
+   "median_yield_rate": 0.2085457271,
+   "apps_idx": 121.0854878894,
+   "admits_idx": 125.2052315614,
+   "enrolled_idx": 103.7799283326
+  }
+ ],
+ "by_sector": [
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2014,
+   "apps": 126357.0,
+   "admits": 58810.0,
+   "enrolled": 10674.0,
+   "admit_rate": 0.465427321,
+   "yield_rate": 0.1814997449,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2015,
+   "apps": 124708.0,
+   "admits": 66556.0,
+   "enrolled": 11279.0,
+   "admit_rate": 0.5336947108,
+   "yield_rate": 0.1694663141,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2016,
+   "apps": 153456.0,
+   "admits": 74457.0,
+   "enrolled": 11251.0,
+   "admit_rate": 0.4852009697,
+   "yield_rate": 0.1511073506,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2017,
+   "apps": 158270.0,
+   "admits": 75011.0,
+   "enrolled": 11903.0,
+   "admit_rate": 0.4739432615,
+   "yield_rate": 0.1586833931,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2018,
+   "apps": 176443.0,
+   "admits": 87646.0,
+   "enrolled": 11269.0,
+   "admit_rate": 0.4967383234,
+   "yield_rate": 0.1285740365,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2019,
+   "apps": 158104.0,
+   "admits": 80152.0,
+   "enrolled": 10790.0,
+   "admit_rate": 0.5069574457,
+   "yield_rate": 0.1346192235,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2020,
+   "apps": 160637.0,
+   "admits": 92967.0,
+   "enrolled": 10505.0,
+   "admit_rate": 0.5787396428,
+   "yield_rate": 0.112997085,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2021,
+   "apps": 150611.0,
+   "admits": 87018.0,
+   "enrolled": 12073.0,
+   "admit_rate": 0.5777665642,
+   "yield_rate": 0.1387414098,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2022,
+   "apps": 168462.0,
+   "admits": 98314.0,
+   "enrolled": 11703.0,
+   "admit_rate": 0.5835974879,
+   "yield_rate": 0.1190369632,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Private nonprofit 4-year",
+   "year": 2023,
+   "apps": 206703.0,
+   "admits": 110406.0,
+   "enrolled": 12039.0,
+   "admit_rate": 0.5341286774,
+   "yield_rate": 0.1090429868,
+   "n_inst": 26
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2014,
+   "apps": 150116.0,
+   "admits": 78150.0,
+   "enrolled": 22928.0,
+   "admit_rate": 0.5205974047,
+   "yield_rate": 0.293384517,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2015,
+   "apps": 148755.0,
+   "admits": 86272.0,
+   "enrolled": 25021.0,
+   "admit_rate": 0.5799603375,
+   "yield_rate": 0.2900245734,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2016,
+   "apps": 178643.0,
+   "admits": 103035.0,
+   "enrolled": 26692.0,
+   "admit_rate": 0.5767648327,
+   "yield_rate": 0.2590576018,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2017,
+   "apps": 182530.0,
+   "admits": 114415.0,
+   "enrolled": 28398.0,
+   "admit_rate": 0.6268284666,
+   "yield_rate": 0.2482017218,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2018,
+   "apps": 197830.0,
+   "admits": 124088.0,
+   "enrolled": 27585.0,
+   "admit_rate": 0.6272456149,
+   "yield_rate": 0.2223019148,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2019,
+   "apps": 193227.0,
+   "admits": 127736.0,
+   "enrolled": 27063.0,
+   "admit_rate": 0.6610670351,
+   "yield_rate": 0.2118666625,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2020,
+   "apps": 207912.0,
+   "admits": 146691.0,
+   "enrolled": 26219.0,
+   "admit_rate": 0.7055436916,
+   "yield_rate": 0.1787362551,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2021,
+   "apps": 197992.0,
+   "admits": 139448.0,
+   "enrolled": 28074.0,
+   "admit_rate": 0.7043112853,
+   "yield_rate": 0.2013223567,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2022,
+   "apps": 227588.0,
+   "admits": 160797.0,
+   "enrolled": 31517.0,
+   "admit_rate": 0.7065267062,
+   "yield_rate": 0.1960049006,
+   "n_inst": 32
+  },
+  {
+   "sector_label": "Public 4-year",
+   "year": 2023,
+   "apps": 295718.0,
+   "admits": 189440.0,
+   "enrolled": 32265.0,
+   "admit_rate": 0.6406103112,
+   "yield_rate": 0.1703177787,
+   "n_inst": 32
+  }
+ ],
+ "test_share": [
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2014,
+   "optional": 0.0940044412
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2015,
+   "optional": 0.1043671355
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2016,
+   "optional": 0.1450777202
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2017,
+   "optional": 0.177646188
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2018,
+   "optional": 0.2087342709
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2019,
+   "optional": 0.245003701
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2020,
+   "optional": 0.5129533679
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2021,
+   "optional": 0.7764618801
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2022,
+   "optional": 0.9274611399
+  },
+  {
+   "g": "All non-HBCU 4-year",
+   "year": 2023,
+   "optional": 0.9437453738
+  },
+  {
+   "g": "HBCU",
+   "year": 2014,
+   "optional": 0.0172413793
+  },
+  {
+   "g": "HBCU",
+   "year": 2015,
+   "optional": 0.0
+  },
+  {
+   "g": "HBCU",
+   "year": 2016,
+   "optional": 0.0344827586
+  },
+  {
+   "g": "HBCU",
+   "year": 2017,
+   "optional": 0.1034482759
+  },
+  {
+   "g": "HBCU",
+   "year": 2018,
+   "optional": 0.0862068966
+  },
+  {
+   "g": "HBCU",
+   "year": 2019,
+   "optional": 0.1206896552
+  },
+  {
+   "g": "HBCU",
+   "year": 2020,
+   "optional": 0.1551724138
+  },
+  {
+   "g": "HBCU",
+   "year": 2021,
+   "optional": 0.5
+  },
+  {
+   "g": "HBCU",
+   "year": 2022,
+   "optional": 0.8620689655
+  },
+  {
+   "g": "HBCU",
+   "year": 2023,
+   "optional": 0.8965517241
+  }
+ ],
+ "enrollment": [
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2010,
+   "enroll_total": 12552678.0,
+   "enroll_ug": 9996678.0,
+   "enroll_grad": 2556000.0,
+   "enroll_ftft": 1750207.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 96.0405386702
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2011,
+   "enroll_total": 12693087.0,
+   "enroll_ug": 10142221.0,
+   "enroll_grad": 2550866.0,
+   "enroll_ftft": 1770890.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 97.1148079213
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2012,
+   "enroll_total": 12704747.0,
+   "enroll_ug": 10173207.0,
+   "enroll_grad": 2531540.0,
+   "enroll_ftft": 1754631.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 97.2040185806
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2013,
+   "enroll_total": 12673931.0,
+   "enroll_ug": 10147236.0,
+   "enroll_grad": 2526695.0,
+   "enroll_ftft": 1759820.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 96.9682453663
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2014,
+   "enroll_total": 12774967.0,
+   "enroll_ug": 10223422.0,
+   "enroll_grad": 2551545.0,
+   "enroll_ftft": 1776668.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 97.7412717966
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2015,
+   "enroll_total": 12893559.0,
+   "enroll_ug": 10311732.0,
+   "enroll_grad": 2581827.0,
+   "enroll_ftft": 1799281.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 98.648619182
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2016,
+   "enroll_total": 12982537.0,
+   "enroll_ug": 10364757.0,
+   "enroll_grad": 2617780.0,
+   "enroll_ftft": 1812860.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 99.3293898549
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2017,
+   "enroll_total": 13028356.0,
+   "enroll_ug": 10372727.0,
+   "enroll_grad": 2655629.0,
+   "enroll_ftft": 1833891.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 99.6799510214
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2018,
+   "enroll_total": 13065120.0,
+   "enroll_ug": 10372178.0,
+   "enroll_grad": 2692942.0,
+   "enroll_ftft": 1854728.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 99.9612323833
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2019,
+   "enroll_total": 13070187.0,
+   "enroll_ug": 10339726.0,
+   "enroll_grad": 2730461.0,
+   "enroll_ftft": 1833960.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 100.0
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2020,
+   "enroll_total": 12957796.0,
+   "enroll_ug": 10155806.0,
+   "enroll_grad": 2801990.0,
+   "enroll_ftft": 1728942.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 99.1400964653
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2021,
+   "enroll_total": 12827214.0,
+   "enroll_ug": 9948384.0,
+   "enroll_grad": 2878830.0,
+   "enroll_ftft": 1791537.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 98.1410135907
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2022,
+   "enroll_total": 12720607.0,
+   "enroll_ug": 9863703.0,
+   "enroll_grad": 2856904.0,
+   "enroll_ftft": 1833448.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 97.3253634397
+  },
+  {
+   "group": "All non-HBCU 4-year",
+   "year": 2023,
+   "enroll_total": 12919211.0,
+   "enroll_ug": 10043531.0,
+   "enroll_grad": 2875680.0,
+   "enroll_ftft": 1878084.0,
+   "n_inst": 2120,
+   "enroll_total_idx": 98.8448826325
+  },
+  {
+   "group": "HBCU",
+   "year": 2010,
+   "enroll_total": 281655.0,
+   "enroll_ug": 243365.0,
+   "enroll_grad": 38290.0,
+   "enroll_ftft": 52395.0,
+   "n_inst": 87,
+   "enroll_total_idx": 111.794474875
+  },
+  {
+   "group": "HBCU",
+   "year": 2011,
+   "enroll_total": 279753.0,
+   "enroll_ug": 241342.0,
+   "enroll_grad": 38411.0,
+   "enroll_ftft": 49817.0,
+   "n_inst": 87,
+   "enroll_total_idx": 111.0395332222
+  },
+  {
+   "group": "HBCU",
+   "year": 2012,
+   "enroll_total": 271933.0,
+   "enroll_ug": 233528.0,
+   "enroll_grad": 38405.0,
+   "enroll_ftft": 46718.0,
+   "n_inst": 87,
+   "enroll_total_idx": 107.935619592
+  },
+  {
+   "group": "HBCU",
+   "year": 2013,
+   "enroll_total": 263387.0,
+   "enroll_ug": 225596.0,
+   "enroll_grad": 37791.0,
+   "enroll_ftft": 45581.0,
+   "n_inst": 87,
+   "enroll_total_idx": 104.5435421132
+  },
+  {
+   "group": "HBCU",
+   "year": 2014,
+   "enroll_total": 255989.0,
+   "enroll_ug": 218960.0,
+   "enroll_grad": 37029.0,
+   "enroll_ftft": 43654.0,
+   "n_inst": 87,
+   "enroll_total_idx": 101.6071286814
+  },
+  {
+   "group": "HBCU",
+   "year": 2015,
+   "enroll_total": 255259.0,
+   "enroll_ug": 219048.0,
+   "enroll_grad": 36211.0,
+   "enroll_ftft": 46195.0,
+   "n_inst": 87,
+   "enroll_total_idx": 101.3173771533
+  },
+  {
+   "group": "HBCU",
+   "year": 2016,
+   "enroll_total": 254124.0,
+   "enroll_ug": 218493.0,
+   "enroll_grad": 35631.0,
+   "enroll_ftft": 48106.0,
+   "n_inst": 87,
+   "enroll_total_idx": 100.866873065
+  },
+  {
+   "group": "HBCU",
+   "year": 2017,
+   "enroll_total": 259717.0,
+   "enroll_ug": 224895.0,
+   "enroll_grad": 34822.0,
+   "enroll_ftft": 51227.0,
+   "n_inst": 87,
+   "enroll_total_idx": 103.0868460745
+  },
+  {
+   "group": "HBCU",
+   "year": 2018,
+   "enroll_total": 255485.0,
+   "enroll_ug": 221831.0,
+   "enroll_grad": 33654.0,
+   "enroll_ftft": 49667.0,
+   "n_inst": 87,
+   "enroll_total_idx": 101.407081051
+  },
+  {
+   "group": "HBCU",
+   "year": 2019,
+   "enroll_total": 251940.0,
+   "enroll_ug": 218862.0,
+   "enroll_grad": 33078.0,
+   "enroll_ftft": 47822.0,
+   "n_inst": 87,
+   "enroll_total_idx": 100.0
+  },
+  {
+   "group": "HBCU",
+   "year": 2020,
+   "enroll_total": 244894.0,
+   "enroll_ug": 211524.0,
+   "enroll_grad": 33370.0,
+   "enroll_ftft": 45322.0,
+   "n_inst": 87,
+   "enroll_total_idx": 97.2033023736
+  },
+  {
+   "group": "HBCU",
+   "year": 2021,
+   "enroll_total": 250201.0,
+   "enroll_ug": 214183.0,
+   "enroll_grad": 36018.0,
+   "enroll_ftft": 48851.0,
+   "n_inst": 87,
+   "enroll_total_idx": 99.3097562912
+  },
+  {
+   "group": "HBCU",
+   "year": 2022,
+   "enroll_total": 252804.0,
+   "enroll_ug": 218089.0,
+   "enroll_grad": 34715.0,
+   "enroll_ftft": 54273.0,
+   "n_inst": 87,
+   "enroll_total_idx": 100.342938795
+  },
+  {
+   "group": "HBCU",
+   "year": 2023,
+   "enroll_total": 254447.0,
+   "enroll_ug": 219360.0,
+   "enroll_grad": 35087.0,
+   "enroll_ftft": 53651.0,
+   "n_inst": 87,
+   "enroll_total_idx": 100.9950781932
+  }
+ ],
+ "decomp": {
+  "2014-2019": {
+   "apps": 0.2396156320367795,
+   "admit_rate": 0.17769492871016918,
+   "yield_rate": -0.2981859127738476,
+   "enrolled": 0.11912464797310114,
+   "check": -6.938893903907228e-17
+  },
+  "2019-2023": {
+   "apps": 0.3577096145985571,
+   "admit_rate": 0.008559921783267472,
+   "yield_rate": -0.20890480693353022,
+   "enrolled": 0.15736472944829416,
+   "check": 1.942890293094024e-16
+  },
+  "2014-2023": {
+   "apps": 0.5973252466353367,
+   "admit_rate": 0.18625485049343654,
+   "yield_rate": -0.5070907197073777,
+   "enrolled": 0.27648937742139534,
+   "check": 1.1102230246251565e-16
+  }
+ },
+ "decomp_peer": {
+  "2014-2019": {
+   "apps": 0.21290324388044066,
+   "admit_rate": -0.0029065890338702545,
+   "yield_rate": -0.2467876621025786,
+   "enrolled": -0.03679100725600814,
+   "check": -6.245004513516506e-17
+  },
+  "2019-2023": {
+   "apps": 0.05793411864547724,
+   "admit_rate": 0.1400478000541616,
+   "yield_rate": -0.22590515714470327,
+   "enrolled": -0.02792323844506449,
+   "check": 4.163336342344337e-17
+  }
+ },
+ "balance": [
+  {
+   "feature": "log_apps_2019",
+   "hbcu_mean": 8.4291098175,
+   "all_nonhbcu_mean": 7.9373853423,
+   "peer_mean": 8.2644508367,
+   "smd_before": 0.3589331387,
+   "smd_after": 0.1201924407
+  },
+  {
+   "feature": "admit_rate_2019",
+   "hbcu_mean": 0.6492024385,
+   "all_nonhbcu_mean": 0.6758771337,
+   "peer_mean": 0.6649578764,
+   "smd_before": -0.1310459684,
+   "smd_after": -0.0774024446
+  },
+  {
+   "feature": "yield_rate_2019",
+   "hbcu_mean": 0.1987509173,
+   "all_nonhbcu_mean": 0.3249451212,
+   "peer_mean": 0.2219950017,
+   "smd_before": -0.785902108,
+   "smd_after": -0.1447576384
+  },
+  {
+   "feature": "log_enroll_2019",
+   "hbcu_mean": 7.8314260546,
+   "all_nonhbcu_mean": 8.0562228506,
+   "peer_mean": 7.9850491737,
+   "smd_before": -0.1901009394,
+   "smd_after": -0.1299124355
+  },
+  {
+   "feature": "apps_growth_14_19",
+   "hbcu_mean": 0.2038120342,
+   "all_nonhbcu_mean": 0.1683856807,
+   "peer_mean": 0.2189490438,
+   "smd_before": 0.0709778496,
+   "smd_after": -0.0303274903
+  }
+ ],
+ "event_study": {
+  "apps": {
+   "peers": [
+    {
+     "year": 2014,
+     "coef": 0.0037476021,
+     "se": 0.0854820407,
+     "lo": -0.1637971975,
+     "hi": 0.1712924018,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2015,
+     "coef": 0.0291572258,
+     "se": 0.0819217397,
+     "lo": -0.131409384,
+     "hi": 0.1897238356,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2016,
+     "coef": 0.1656499988,
+     "se": 0.0720765654,
+     "lo": 0.0243799306,
+     "hi": 0.3069200671,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2017,
+     "coef": 0.1093326612,
+     "se": 0.0557529462,
+     "lo": 5.68865e-05,
+     "hi": 0.2186084358,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2018,
+     "coef": 0.0899664005,
+     "se": 0.0453059277,
+     "lo": 0.0011667821,
+     "hi": 0.1787660188,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2020,
+     "coef": 0.0898416175,
+     "se": 0.0597666836,
+     "lo": -0.0273010824,
+     "hi": 0.2069843175,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2021,
+     "coef": 0.0600081658,
+     "se": 0.0771740407,
+     "lo": -0.0912529539,
+     "hi": 0.2112692856,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2022,
+     "coef": 0.1371814005,
+     "se": 0.0830172567,
+     "lo": -0.0255324226,
+     "hi": 0.2998952236,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    },
+    {
+     "year": 2023,
+     "coef": 0.2473899707,
+     "se": 0.0993054514,
+     "lo": 0.052751286,
+     "hi": 0.4420286554,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0189336164
+    }
+   ],
+   "peers_testctrl": [
+    {
+     "year": 2014,
+     "coef": -3.46162e-05,
+     "se": 0.0855140718,
+     "lo": -0.1676421969,
+     "hi": 0.1675729644,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2015,
+     "coef": 0.0274620423,
+     "se": 0.0816434654,
+     "lo": -0.1325591498,
+     "hi": 0.1874832344,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2016,
+     "coef": 0.1642274077,
+     "se": 0.0720098367,
+     "lo": 0.0230881277,
+     "hi": 0.3053666876,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2017,
+     "coef": 0.1069730339,
+     "se": 0.0556012878,
+     "lo": -0.0020054902,
+     "hi": 0.2159515581,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2018,
+     "coef": 0.0906819553,
+     "se": 0.0453099625,
+     "lo": 0.0018744287,
+     "hi": 0.1794894819,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2020,
+     "coef": 0.104936417,
+     "se": 0.0609287503,
+     "lo": -0.0144839337,
+     "hi": 0.2243567676,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2021,
+     "coef": 0.0758525941,
+     "se": 0.0767395496,
+     "lo": -0.0745569231,
+     "hi": 0.2262621114,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2022,
+     "coef": 0.1363721421,
+     "se": 0.0821657966,
+     "lo": -0.0246728194,
+     "hi": 0.2974171035,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    },
+    {
+     "year": 2023,
+     "coef": 0.2473473781,
+     "se": 0.0988362934,
+     "lo": 0.0536282431,
+     "hi": 0.4410665131,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0637354907,
+     "pretrend_p": 0.0189452466
+    }
+   ],
+   "all": [
+    {
+     "year": 2014,
+     "coef": -0.0375338378,
+     "se": 0.0742284082,
+     "lo": -0.1830215178,
+     "hi": 0.1079538423,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2015,
+     "coef": -0.0451373751,
+     "se": 0.0724443057,
+     "lo": -0.1871282143,
+     "hi": 0.0968534641,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2016,
+     "coef": 0.0992210051,
+     "se": 0.0627441544,
+     "lo": -0.0237575375,
+     "hi": 0.2221995477,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2017,
+     "coef": 0.0591167004,
+     "se": 0.0478202033,
+     "lo": -0.034610898,
+     "hi": 0.1528442988,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2018,
+     "coef": 0.0630387223,
+     "se": 0.0406088853,
+     "lo": -0.0165546929,
+     "hi": 0.1426321375,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2020,
+     "coef": 0.0554020045,
+     "se": 0.0566994118,
+     "lo": -0.0557288426,
+     "hi": 0.1665328516,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2021,
+     "coef": -0.0534061103,
+     "se": 0.072052493,
+     "lo": -0.1946289965,
+     "hi": 0.0878167759,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2022,
+     "coef": 0.0447547753,
+     "se": 0.0765906475,
+     "lo": -0.1053628938,
+     "hi": 0.1948724443,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    },
+    {
+     "year": 2023,
+     "coef": 0.1513312883,
+     "se": 0.093626502,
+     "lo": -0.0321766556,
+     "hi": 0.3348392322,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0102864448
+    }
+   ]
+  },
+  "admits": {
+   "peers": [
+    {
+     "year": 2014,
+     "coef": -0.1889823539,
+     "se": 0.0719547427,
+     "lo": -0.3300136496,
+     "hi": -0.0479510581,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2015,
+     "coef": -0.072746571,
+     "se": 0.0743406232,
+     "lo": -0.2184541925,
+     "hi": 0.0729610504,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2016,
+     "coef": 0.0264619635,
+     "se": 0.0621658987,
+     "lo": -0.095383198,
+     "hi": 0.148307125,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2017,
+     "coef": 0.0049467946,
+     "se": 0.050701475,
+     "lo": -0.0944280963,
+     "hi": 0.1043216856,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2018,
+     "coef": 0.0483063857,
+     "se": 0.04439058,
+     "lo": -0.0386991511,
+     "hi": 0.1353119225,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2020,
+     "coef": 0.0820385742,
+     "se": 0.0589027198,
+     "lo": -0.0334107567,
+     "hi": 0.197487905,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2021,
+     "coef": -0.0053685966,
+     "se": 0.0794594676,
+     "lo": -0.1611091531,
+     "hi": 0.1503719599,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2022,
+     "coef": 0.0678379328,
+     "se": 0.0828481842,
+     "lo": -0.0945445082,
+     "hi": 0.2302203738,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    },
+    {
+     "year": 2023,
+     "coef": 0.0881492728,
+     "se": 0.1010563937,
+     "lo": -0.1099212589,
+     "hi": 0.2862198044,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0057324406
+    }
+   ],
+   "peers_testctrl": [
+    {
+     "year": 2014,
+     "coef": -0.1957024515,
+     "se": 0.0716659021,
+     "lo": -0.3361676196,
+     "hi": -0.0552372834,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2015,
+     "coef": -0.0757585067,
+     "se": 0.0738141622,
+     "lo": -0.2204342646,
+     "hi": 0.0689172512,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2016,
+     "coef": 0.0239343592,
+     "se": 0.0622152057,
+     "lo": -0.0980074439,
+     "hi": 0.1458761624,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2017,
+     "coef": 0.0007543013,
+     "se": 0.0509420196,
+     "lo": -0.0990920572,
+     "hi": 0.1006006598,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2018,
+     "coef": 0.0495777556,
+     "se": 0.044825518,
+     "lo": -0.0382802597,
+     "hi": 0.1374357708,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2020,
+     "coef": 0.1088584233,
+     "se": 0.0587909243,
+     "lo": -0.0063717883,
+     "hi": 0.2240886349,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2021,
+     "coef": 0.0227831637,
+     "se": 0.0766591718,
+     "lo": -0.127468813,
+     "hi": 0.1730351405,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2022,
+     "coef": 0.0664000741,
+     "se": 0.0807697593,
+     "lo": -0.0919086542,
+     "hi": 0.2247088024,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    },
+    {
+     "year": 2023,
+     "coef": 0.088073596,
+     "se": 0.0996806991,
+     "lo": -0.1073005742,
+     "hi": 0.2834477662,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.1132427263,
+     "pretrend_p": 0.0038081465
+    }
+   ],
+   "all": [
+    {
+     "year": 2014,
+     "coef": -0.2226202231,
+     "se": 0.0637241144,
+     "lo": -0.3475194873,
+     "hi": -0.0977209589,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2015,
+     "coef": -0.126183129,
+     "se": 0.0665122661,
+     "lo": -0.2565471705,
+     "hi": 0.0041809126,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2016,
+     "coef": -0.0352307062,
+     "se": 0.0551347464,
+     "lo": -0.1432948092,
+     "hi": 0.0728333967,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2017,
+     "coef": -0.0390796145,
+     "se": 0.0437727471,
+     "lo": -0.1248741989,
+     "hi": 0.0467149698,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2018,
+     "coef": 0.0306360465,
+     "se": 0.0403008307,
+     "lo": -0.0483535816,
+     "hi": 0.1096256746,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2020,
+     "coef": 0.0788701133,
+     "se": 0.0555803625,
+     "lo": -0.0300673972,
+     "hi": 0.1878076239,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2021,
+     "coef": -0.0567989653,
+     "se": 0.0746690615,
+     "lo": -0.2031503258,
+     "hi": 0.0895523953,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2022,
+     "coef": 0.0400479156,
+     "se": 0.0767544889,
+     "lo": -0.1103908826,
+     "hi": 0.1904867139,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    },
+    {
+     "year": 2023,
+     "coef": 0.0719952062,
+     "se": 0.0954592611,
+     "lo": -0.1151049455,
+     "hi": 0.2590953579,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.0011528741
+    }
+   ]
+  },
+  "enrolled": {
+   "peers": [
+    {
+     "year": 2014,
+     "coef": -0.106331383,
+     "se": 0.0633402629,
+     "lo": -0.2304782982,
+     "hi": 0.0178155322,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2015,
+     "coef": -0.0049775374,
+     "se": 0.051450254,
+     "lo": -0.1058200353,
+     "hi": 0.0958649605,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2016,
+     "coef": 0.0143060104,
+     "se": 0.0553618448,
+     "lo": -0.0942032054,
+     "hi": 0.1228152263,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2017,
+     "coef": 0.0530147659,
+     "se": 0.0417847353,
+     "lo": -0.0288833153,
+     "hi": 0.134912847,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2018,
+     "coef": 0.0301930611,
+     "se": 0.037183591,
+     "lo": -0.0426867773,
+     "hi": 0.1030728994,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2020,
+     "coef": -0.0262870486,
+     "se": 0.0578452392,
+     "lo": -0.1396637175,
+     "hi": 0.0870896203,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2021,
+     "coef": 0.0412430265,
+     "se": 0.0622779763,
+     "lo": -0.080821807,
+     "hi": 0.16330786,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2022,
+     "coef": 0.1248547427,
+     "se": 0.0496840982,
+     "lo": 0.0274739103,
+     "hi": 0.2222355751,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    },
+    {
+     "year": 2023,
+     "coef": 0.1451052951,
+     "se": 0.0471483146,
+     "lo": 0.0526945984,
+     "hi": 0.2375159917,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0838935609
+    }
+   ],
+   "peers_testctrl": [
+    {
+     "year": 2014,
+     "coef": -0.1106107916,
+     "se": 0.062979697,
+     "lo": -0.2340509978,
+     "hi": 0.0128294145,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2015,
+     "coef": -0.0068955607,
+     "se": 0.0519715405,
+     "lo": -0.1087597801,
+     "hi": 0.0949686587,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2016,
+     "coef": 0.0126964131,
+     "se": 0.0557029146,
+     "lo": -0.0964812995,
+     "hi": 0.1218741256,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2017,
+     "coef": 0.0503449546,
+     "se": 0.0422430144,
+     "lo": -0.0324513536,
+     "hi": 0.1331412629,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2018,
+     "coef": 0.0310026789,
+     "se": 0.0377701144,
+     "lo": -0.0430267453,
+     "hi": 0.1050321031,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2020,
+     "coef": -0.0092079673,
+     "se": 0.0577822779,
+     "lo": -0.1224612319,
+     "hi": 0.1040452973,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2021,
+     "coef": 0.0591702789,
+     "se": 0.0623458156,
+     "lo": -0.0630275196,
+     "hi": 0.1813680774,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2022,
+     "coef": 0.1239391035,
+     "se": 0.049430288,
+     "lo": 0.0270557391,
+     "hi": 0.2208224679,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    },
+    {
+     "year": 2023,
+     "coef": 0.1450571035,
+     "se": 0.0473561917,
+     "lo": 0.0522389679,
+     "hi": 0.2378752392,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0721138185,
+     "pretrend_p": 0.0760623079
+    }
+   ],
+   "all": [
+    {
+     "year": 2014,
+     "coef": -0.0622592646,
+     "se": 0.0554298524,
+     "lo": -0.1709017753,
+     "hi": 0.0463832461,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2015,
+     "coef": 0.0176009429,
+     "se": 0.0445719964,
+     "lo": -0.0697601701,
+     "hi": 0.1049620559,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2016,
+     "coef": 0.0300470954,
+     "se": 0.0489655857,
+     "lo": -0.0659254526,
+     "hi": 0.1260196434,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2017,
+     "coef": 0.0638959192,
+     "se": 0.0369039826,
+     "lo": -0.0084358866,
+     "hi": 0.1362277251,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2018,
+     "coef": 0.0385940813,
+     "se": 0.033919338,
+     "lo": -0.0278878212,
+     "hi": 0.1050759839,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2020,
+     "coef": -0.0553536776,
+     "se": 0.0541186009,
+     "lo": -0.1614261353,
+     "hi": 0.0507187802,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2021,
+     "coef": -0.0128858677,
+     "se": 0.0573472628,
+     "lo": -0.1252865028,
+     "hi": 0.0995147674,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2022,
+     "coef": 0.062263543,
+     "se": 0.0438366122,
+     "lo": -0.0236562169,
+     "hi": 0.1481833029,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    },
+    {
+     "year": 2023,
+     "coef": 0.0892960153,
+     "se": 0.0427915505,
+     "lo": 0.0054245763,
+     "hi": 0.1731674544,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1336645547
+    }
+   ]
+  },
+  "admit_rate": {
+   "peers": [
+    {
+     "year": 2014,
+     "coef": -0.1013510201,
+     "se": 0.0332957027,
+     "lo": -0.1666105975,
+     "hi": -0.0360914428,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2015,
+     "coef": -0.0584676278,
+     "se": 0.0321056226,
+     "lo": -0.1213946481,
+     "hi": 0.0044593924,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2016,
+     "coef": -0.0666841862,
+     "se": 0.0321864294,
+     "lo": -0.1297695878,
+     "hi": -0.0035987847,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2017,
+     "coef": -0.0591316567,
+     "se": 0.0259178657,
+     "lo": -0.1099306736,
+     "hi": -0.0083326399,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2018,
+     "coef": -0.0270912835,
+     "se": 0.0226427011,
+     "lo": -0.0714709778,
+     "hi": 0.0172884107,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2020,
+     "coef": -0.0084742064,
+     "se": 0.0201285191,
+     "lo": -0.0479261038,
+     "hi": 0.030977691,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2021,
+     "coef": -0.0492780013,
+     "se": 0.0285171333,
+     "lo": -0.1051715826,
+     "hi": 0.0066155801,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2022,
+     "coef": -0.0492531461,
+     "se": 0.0299427133,
+     "lo": -0.1079408642,
+     "hi": 0.009434572,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    },
+    {
+     "year": 2023,
+     "coef": -0.0972921565,
+     "se": 0.0326924394,
+     "lo": -0.1613693377,
+     "hi": -0.0332149753,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.0413353032
+    }
+   ],
+   "peers_testctrl": [
+    {
+     "year": 2014,
+     "coef": -0.1030974145,
+     "se": 0.0330086093,
+     "lo": -0.1677942888,
+     "hi": -0.0384005402,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2015,
+     "coef": -0.0592503587,
+     "se": 0.0320502848,
+     "lo": -0.1220689168,
+     "hi": 0.0035681995,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2016,
+     "coef": -0.0673410508,
+     "se": 0.0321727411,
+     "lo": -0.1303996233,
+     "hi": -0.0042824782,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2017,
+     "coef": -0.0602211866,
+     "se": 0.0259936063,
+     "lo": -0.1111686548,
+     "hi": -0.0092737183,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2018,
+     "coef": -0.0267608846,
+     "se": 0.0228609069,
+     "lo": -0.0715682621,
+     "hi": 0.0180464929,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2020,
+     "coef": -0.0015043622,
+     "se": 0.0200994757,
+     "lo": -0.0408993347,
+     "hi": 0.0378906102,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2021,
+     "coef": -0.0419620249,
+     "se": 0.0280931141,
+     "lo": -0.0970245285,
+     "hi": 0.0131004787,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2022,
+     "coef": -0.0496268115,
+     "se": 0.0297138262,
+     "lo": -0.1078659109,
+     "hi": 0.0086122878,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    },
+    {
+     "year": 2023,
+     "coef": -0.0973118231,
+     "se": 0.0325374073,
+     "lo": -0.1610851414,
+     "hi": -0.0335385048,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": 0.0294291049,
+     "pretrend_p": 0.0331265332
+    }
+   ],
+   "all": [
+    {
+     "year": 2014,
+     "coef": -0.090098487,
+     "se": 0.0301608584,
+     "lo": -0.1492137696,
+     "hi": -0.0309832045,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2015,
+     "coef": -0.0362050414,
+     "se": 0.029503471,
+     "lo": -0.0940318446,
+     "hi": 0.0216217617,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2016,
+     "coef": -0.0532699894,
+     "se": 0.0297819783,
+     "lo": -0.111642667,
+     "hi": 0.0051026881,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2017,
+     "coef": -0.0467494539,
+     "se": 0.0237961934,
+     "lo": -0.0933899931,
+     "hi": -0.0001089148,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2018,
+     "coef": -0.0148436257,
+     "se": 0.0211576203,
+     "lo": -0.0563125614,
+     "hi": 0.0266253101,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2020,
+     "coef": 0.0172724501,
+     "se": 0.0182125674,
+     "lo": -0.018424182,
+     "hi": 0.0529690821,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2021,
+     "coef": -0.0075272282,
+     "se": 0.0261001598,
+     "lo": -0.0586835414,
+     "hi": 0.0436290849,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2022,
+     "coef": -0.0061410474,
+     "se": 0.0271899296,
+     "lo": -0.0594333095,
+     "hi": 0.0471512147,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    },
+    {
+     "year": 2023,
+     "coef": -0.0458158269,
+     "se": 0.0303250546,
+     "lo": -0.1052529338,
+     "hi": 0.0136212801,
+     "n_obs": 14090,
+     "n_inst": 1409,
+     "pretrend_p": 0.010425051
+    }
+   ]
+  },
+  "yield_rate": {
+   "peers": [
+    {
+     "year": 2014,
+     "coef": 0.0095154572,
+     "se": 0.0155547484,
+     "lo": -0.0209718498,
+     "hi": 0.0400027641,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2015,
+     "coef": 0.0065524839,
+     "se": 0.0147001311,
+     "lo": -0.0222597729,
+     "hi": 0.0353647408,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2016,
+     "coef": -0.0158470347,
+     "se": 0.0140904768,
+     "lo": -0.0434643692,
+     "hi": 0.0117702998,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2017,
+     "coef": 0.0039944223,
+     "se": 0.0099986542,
+     "lo": -0.0156029399,
+     "hi": 0.0235917845,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2018,
+     "coef": -0.0048105435,
+     "se": 0.0095284226,
+     "lo": -0.0234862519,
+     "hi": 0.0138651648,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2020,
+     "coef": -0.0036241146,
+     "se": 0.0152301205,
+     "lo": -0.0334751507,
+     "hi": 0.0262269216,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2021,
+     "coef": 0.0111557128,
+     "se": 0.0143067567,
+     "lo": -0.0168855303,
+     "hi": 0.0391969559,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2022,
+     "coef": 0.0163629772,
+     "se": 0.0143932132,
+     "lo": -0.0118477208,
+     "hi": 0.0445736751,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    },
+    {
+     "year": 2023,
+     "coef": 0.0224485325,
+     "se": 0.0148483536,
+     "lo": -0.0066542405,
+     "hi": 0.0515513055,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "pretrend_p": 0.3365954185
+    }
+   ],
+   "peers_testctrl": [
+    {
+     "year": 2014,
+     "coef": 0.009641061,
+     "se": 0.0155598625,
+     "lo": -0.0208562696,
+     "hi": 0.0401383915,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2015,
+     "coef": 0.0066087793,
+     "se": 0.0146969108,
+     "lo": -0.0221971658,
+     "hi": 0.0354147245,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2016,
+     "coef": -0.0157997918,
+     "se": 0.0141266405,
+     "lo": -0.0434880072,
+     "hi": 0.0118884235,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2017,
+     "coef": 0.0040727832,
+     "se": 0.0100390519,
+     "lo": -0.0156037584,
+     "hi": 0.0237493249,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2018,
+     "coef": -0.0048343064,
+     "se": 0.0095215286,
+     "lo": -0.0234965025,
+     "hi": 0.0138278898,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2020,
+     "coef": -0.0041253982,
+     "se": 0.0149562037,
+     "lo": -0.0334395575,
+     "hi": 0.0251887611,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2021,
+     "coef": 0.0106295347,
+     "se": 0.0139840675,
+     "lo": -0.0167792377,
+     "hi": 0.0380383071,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2022,
+     "coef": 0.0163898518,
+     "se": 0.0143773017,
+     "lo": -0.0117896595,
+     "hi": 0.0445693632,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    },
+    {
+     "year": 2023,
+     "coef": 0.022449947,
+     "se": 0.0148243232,
+     "lo": -0.0066057266,
+     "hi": 0.0515056205,
+     "n_obs": 1870,
+     "n_inst": 187,
+     "test_optional_coef": -0.0021165939,
+     "pretrend_p": 0.3304894772
+    }
+   ],
+   "all": [
+    {
+     "year": 2014,
+     "coef": 0.0224000265,
+     "se": 0.0130080462,
+     "lo": -0.003095744,
+     "hi": 0.047895797,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2015,
+     "coef": 0.0173657275,
+     "se": 0.0127693761,
+     "lo": -0.0076622496,
+     "hi": 0.0423937046,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2016,
+     "coef": 0.0017975428,
+     "se": 0.0123572081,
+     "lo": -0.0224225851,
+     "hi": 0.0260176707,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2017,
+     "coef": 0.0139809618,
+     "se": 0.0085903599,
+     "lo": -0.0028561436,
+     "hi": 0.0308180672,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2018,
+     "coef": -0.0024879666,
+     "se": 0.0087014112,
+     "lo": -0.0195427324,
+     "hi": 0.0145667993,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2020,
+     "coef": -0.0064819653,
+     "se": 0.0143571891,
+     "lo": -0.034622056,
+     "hi": 0.0216581255,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2021,
+     "coef": 0.0125253577,
+     "se": 0.0131674782,
+     "lo": -0.0132828995,
+     "hi": 0.0383336149,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2022,
+     "coef": 0.0091453457,
+     "se": 0.0129846492,
+     "lo": -0.0163045668,
+     "hi": 0.0345952582,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    },
+    {
+     "year": 2023,
+     "coef": 0.0134377935,
+     "se": 0.0134030658,
+     "lo": -0.0128322155,
+     "hi": 0.0397078024,
+     "n_obs": 14087,
+     "n_inst": 1409,
+     "pretrend_p": 0.1468820264
+    }
+   ]
+  }
+ },
+ "robustness": {
+  "drop_anomalies": {
+   "apps": [
+    {
+     "year": 2014,
+     "coef": -0.0782182726,
+     "se": 0.099591271,
+     "lo": -0.2734171638,
+     "hi": 0.1169806185,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2015,
+     "coef": -0.060771114,
+     "se": 0.0920400945,
+     "lo": -0.2411696992,
+     "hi": 0.1196274712,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2016,
+     "coef": 0.1137494649,
+     "se": 0.0804495033,
+     "lo": -0.0439315617,
+     "hi": 0.2714304914,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2017,
+     "coef": 0.111360829,
+     "se": 0.0651140363,
+     "lo": -0.0162626822,
+     "hi": 0.2389843401,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2018,
+     "coef": 0.0737755101,
+     "se": 0.0390318233,
+     "lo": -0.0027268637,
+     "hi": 0.1502778838,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2020,
+     "coef": 0.0626480552,
+     "se": 0.066530748,
+     "lo": -0.0677522109,
+     "hi": 0.1930483212,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2021,
+     "coef": 0.1058364166,
+     "se": 0.0852352613,
+     "lo": -0.0612246955,
+     "hi": 0.2728975287,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2022,
+     "coef": 0.1435576405,
+     "se": 0.0989248435,
+     "lo": -0.0503350529,
+     "hi": 0.3374503338,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    },
+    {
+     "year": 2023,
+     "coef": 0.2504492301,
+     "se": 0.1224178133,
+     "lo": 0.010510316,
+     "hi": 0.4903881443,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0206218565
+    }
+   ],
+   "enrolled": [
+    {
+     "year": 2014,
+     "coef": -0.1414081528,
+     "se": 0.0770679108,
+     "lo": -0.292461258,
+     "hi": 0.0096449524,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2015,
+     "coef": -0.0235073791,
+     "se": 0.0605310295,
+     "lo": -0.1421481969,
+     "hi": 0.0951334387,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2016,
+     "coef": 0.0280741772,
+     "se": 0.0578500383,
+     "lo": -0.0853118978,
+     "hi": 0.1414602522,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2017,
+     "coef": 0.0695924848,
+     "se": 0.0439743655,
+     "lo": -0.0165972717,
+     "hi": 0.1557822413,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2018,
+     "coef": 0.0536580153,
+     "se": 0.0445116046,
+     "lo": -0.0335847297,
+     "hi": 0.1409007604,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2020,
+     "coef": 0.022838533,
+     "se": 0.0581029209,
+     "lo": -0.0910431921,
+     "hi": 0.136720258,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2021,
+     "coef": 0.0951857031,
+     "se": 0.0653258021,
+     "lo": -0.032852869,
+     "hi": 0.2232242751,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2022,
+     "coef": 0.1513777225,
+     "se": 0.0615990398,
+     "lo": 0.0306436044,
+     "hi": 0.2721118405,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    },
+    {
+     "year": 2023,
+     "coef": 0.1719323685,
+     "se": 0.0582445376,
+     "lo": 0.0577730748,
+     "hi": 0.2860916621,
+     "n_obs": 1680,
+     "n_inst": 168,
+     "pretrend_p": 0.0125142009
+    }
+   ]
+  },
+  "drop_top5": {
+   "apps": [
+    {
+     "year": 2014,
+     "coef": 0.0456254546,
+     "se": 0.0877003878,
+     "lo": -0.1262673054,
+     "hi": 0.2175182146,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2015,
+     "coef": 0.0605689745,
+     "se": 0.0851162861,
+     "lo": -0.1062589463,
+     "hi": 0.2273968953,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2016,
+     "coef": 0.1828710505,
+     "se": 0.0742309006,
+     "lo": 0.0373784852,
+     "hi": 0.3283636157,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2017,
+     "coef": 0.1116433445,
+     "se": 0.0562192111,
+     "lo": 0.0014536908,
+     "hi": 0.2218329983,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2018,
+     "coef": 0.10278058,
+     "se": 0.0479240789,
+     "lo": 0.0088493853,
+     "hi": 0.1967117746,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2020,
+     "coef": 0.0749587407,
+     "se": 0.0620721819,
+     "lo": -0.0467027357,
+     "hi": 0.1966202172,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2021,
+     "coef": 0.0204417712,
+     "se": 0.0792588164,
+     "lo": -0.134905509,
+     "hi": 0.1757890513,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2022,
+     "coef": 0.0958191953,
+     "se": 0.0850810685,
+     "lo": -0.0709396989,
+     "hi": 0.2625780895,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    },
+    {
+     "year": 2023,
+     "coef": 0.1756906879,
+     "se": 0.0986277169,
+     "lo": -0.0176196372,
+     "hi": 0.3690010129,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.0333246314
+    }
+   ],
+   "enrolled": [
+    {
+     "year": 2014,
+     "coef": -0.0852071641,
+     "se": 0.066134466,
+     "lo": -0.2148307175,
+     "hi": 0.0444163893,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2015,
+     "coef": 0.008182147,
+     "se": 0.0541512085,
+     "lo": -0.0979542217,
+     "hi": 0.1143185156,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2016,
+     "coef": 0.0245613851,
+     "se": 0.0587942946,
+     "lo": -0.0906754324,
+     "hi": 0.1397982025,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2017,
+     "coef": 0.0577517863,
+     "se": 0.0445488163,
+     "lo": -0.0295638937,
+     "hi": 0.1450674663,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2018,
+     "coef": 0.0338518324,
+     "se": 0.0399538542,
+     "lo": -0.0444577218,
+     "hi": 0.1121613866,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2019,
+     "coef": 0.0,
+     "se": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2020,
+     "coef": -0.0329514898,
+     "se": 0.0618610272,
+     "lo": -0.1541991032,
+     "hi": 0.0882961236,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2021,
+     "coef": 0.0216124742,
+     "se": 0.0653847976,
+     "lo": -0.1065417291,
+     "hi": 0.1497666775,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2022,
+     "coef": 0.1047007017,
+     "se": 0.051773979,
+     "lo": 0.0032237029,
+     "hi": 0.2061777006,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    },
+    {
+     "year": 2023,
+     "coef": 0.1325291604,
+     "se": 0.0497429349,
+     "lo": 0.0350330081,
+     "hi": 0.2300253127,
+     "n_obs": 1820,
+     "n_inst": 182,
+     "pretrend_p": 0.1916916766
+    }
+   ]
+  }
+ },
+ "forecast": {
+  "apps": {
+   "history": [
+    {
+     "year": 2014,
+     "value": 276473.0
+    },
+    {
+     "year": 2015,
+     "value": 273463.0
+    },
+    {
+     "year": 2016,
+     "value": 332099.0
+    },
+    {
+     "year": 2017,
+     "value": 340800.0
+    },
+    {
+     "year": 2018,
+     "value": 374273.0
+    },
+    {
+     "year": 2019,
+     "value": 351331.0
+    },
+    {
+     "year": 2020,
+     "value": 368549.0
+    },
+    {
+     "year": 2021,
+     "value": 348603.0
+    },
+    {
+     "year": 2022,
+     "value": 396050.0
+    },
+    {
+     "year": 2023,
+     "value": 502421.0
+    }
+   ],
+   "backtest": [
+    {
+     "model": "damped_trend",
+     "h": 1,
+     "mape": 10.1071108388,
+     "n_forecasts": 4
+    },
+    {
+     "model": "damped_trend",
+     "h": 2,
+     "mape": 12.0766718356,
+     "n_forecasts": 3
+    },
+    {
+     "model": "drift",
+     "h": 1,
+     "mape": 9.3708786421,
+     "n_forecasts": 4
+    },
+    {
+     "model": "drift",
+     "h": 2,
+     "mape": 13.0661207902,
+     "n_forecasts": 3
+    },
+    {
+     "model": "linear_trend",
+     "h": 1,
+     "mape": 10.8129787864,
+     "n_forecasts": 4
+    },
+    {
+     "model": "linear_trend",
+     "h": 2,
+     "mape": 16.0523054489,
+     "n_forecasts": 3
+    },
+    {
+     "model": "naive",
+     "h": 1,
+     "mape": 10.8863173193,
+     "n_forecasts": 4
+    },
+    {
+     "model": "naive",
+     "h": 2,
+     "mape": 12.7805775739,
+     "n_forecasts": 3
+    }
+   ],
+   "model": "damped_trend",
+   "forecast": [
+    {
+     "year": 2024,
+     "mean": 459502.3613698463,
+     "lo80": 415900.9991963208,
+     "hi80": 507674.7122812218,
+     "lo95": 394520.433384258,
+     "hi95": 535187.5397004208,
+     "model": "damped_trend"
+    },
+    {
+     "year": 2025,
+     "mean": 480600.84537526,
+     "lo80": 434997.4853092965,
+     "hi80": 530985.075491144,
+     "lo95": 412635.2105523116,
+     "hi95": 559761.1805019064,
+     "model": "damped_trend"
+    },
+    {
+     "year": 2026,
+     "mean": 502216.9631290626,
+     "lo80": 454562.4877609491,
+     "hi80": 554867.3391351638,
+     "lo95": 431194.4186211403,
+     "hi95": 584937.7152448432,
+     "model": "damped_trend"
+    }
+   ],
+   "alt_forecasts": {
+    "drift": [
+     {
+      "year": 2024,
+      "mean": 536897.8674714332,
+      "lo80": 465254.268694622,
+      "hi80": 619573.7245015518,
+      "lo95": 431283.6363877113,
+      "hi95": 668375.2773690585,
+      "model": "drift"
+     },
+     {
+      "year": 2025,
+      "mean": 573740.5882623803,
+      "lo80": 463933.9112271819,
+      "hi80": 709536.972084949,
+      "lo95": 414588.1766436443,
+      "hi95": 793988.5437268621,
+      "model": "drift"
+     },
+     {
+      "year": 2026,
+      "mean": 613111.5107049223,
+      "lo80": 467219.3029587542,
+      "hi80": 804559.4909678993,
+      "lo95": 404618.2385858353,
+      "hi95": 929038.0133942672,
+      "model": "drift"
+     }
+    ],
+    "damped_trend": [
+     {
+      "year": 2024,
+      "mean": 459502.3613698463,
+      "lo80": 415900.9991963208,
+      "hi80": 507674.7122812218,
+      "lo95": 394520.433384258,
+      "hi95": 535187.5397004208,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2025,
+      "mean": 480600.84537526,
+      "lo80": 434997.4853092965,
+      "hi80": 530985.075491144,
+      "lo95": 412635.2105523116,
+      "hi95": 559761.1805019064,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2026,
+      "mean": 502216.9631290626,
+      "lo80": 454562.4877609491,
+      "hi80": 554867.3391351638,
+      "lo95": 431194.4186211403,
+      "hi95": 584937.7152448432,
+      "model": "damped_trend"
+     }
+    ],
+    "naive": [
+     {
+      "year": 2024,
+      "mean": 502420.9999999998,
+      "lo80": 438589.7090418612,
+      "hi80": 575542.1434589722,
+      "lo95": 408150.916723911,
+      "hi95": 618464.521082409,
+      "model": "naive"
+     },
+     {
+      "year": 2025,
+      "mean": 502420.9999999998,
+      "lo80": 414587.2727625782,
+      "hi80": 608863.0255313148,
+      "lo95": 374489.1520712118,
+      "hi95": 674056.5376724157,
+      "model": "naive"
+     },
+     {
+      "year": 2026,
+      "mean": 502420.9999999998,
+      "lo80": 397064.0771142331,
+      "hi80": 635733.3130601437,
+      "lo95": 350554.367029732,
+      "hi95": 720079.066136952,
+      "model": "naive"
+     }
+    ]
+   }
+  },
+  "admits": {
+   "history": [
+    {
+     "year": 2014,
+     "value": 136960.0
+    },
+    {
+     "year": 2015,
+     "value": 152828.0
+    },
+    {
+     "year": 2016,
+     "value": 177492.0
+    },
+    {
+     "year": 2017,
+     "value": 189426.0
+    },
+    {
+     "year": 2018,
+     "value": 211734.0
+    },
+    {
+     "year": 2019,
+     "value": 207888.0
+    },
+    {
+     "year": 2020,
+     "value": 239658.0
+    },
+    {
+     "year": 2021,
+     "value": 226466.0
+    },
+    {
+     "year": 2022,
+     "value": 259111.0
+    },
+    {
+     "year": 2023,
+     "value": 299846.0
+    }
+   ],
+   "backtest": [
+    {
+     "model": "damped_trend",
+     "h": 1,
+     "mape": 8.5966998576,
+     "n_forecasts": 4
+    },
+    {
+     "model": "damped_trend",
+     "h": 2,
+     "mape": 7.5750203154,
+     "n_forecasts": 3
+    },
+    {
+     "model": "drift",
+     "h": 1,
+     "mape": 8.5948857807,
+     "n_forecasts": 4
+    },
+    {
+     "model": "drift",
+     "h": 2,
+     "mape": 10.910367167,
+     "n_forecasts": 3
+    },
+    {
+     "model": "linear_trend",
+     "h": 1,
+     "mape": 6.4043128128,
+     "n_forecasts": 4
+    },
+    {
+     "model": "linear_trend",
+     "h": 2,
+     "mape": 10.6915499238,
+     "n_forecasts": 3
+    },
+    {
+     "model": "naive",
+     "h": 1,
+     "mape": 11.316425514,
+     "n_forecasts": 4
+    },
+    {
+     "model": "naive",
+     "h": 2,
+     "mape": 13.3945315933,
+     "n_forecasts": 3
+    }
+   ],
+   "model": "damped_trend",
+   "forecast": [
+    {
+     "year": 2024,
+     "mean": 294646.9527060739,
+     "lo80": 277430.5236445221,
+     "hi80": 312931.7769309899,
+     "lo95": 268727.7270656246,
+     "hi95": 323066.1297476544,
+     "model": "damped_trend"
+    },
+    {
+     "year": 2025,
+     "mean": 309053.9688315107,
+     "lo80": 290995.7275635388,
+     "hi80": 328232.8453762362,
+     "lo95": 281867.4002127661,
+     "hi95": 338862.7261556672,
+     "model": "damped_trend"
+    },
+    {
+     "year": 2026,
+     "mean": 323027.3934772142,
+     "lo80": 304152.6750334754,
+     "hi80": 343073.4151037746,
+     "lo95": 294611.6236100386,
+     "hi95": 354183.9105262222,
+     "model": "damped_trend"
+    }
+   ],
+   "alt_forecasts": {
+    "drift": [
+     {
+      "year": 2024,
+      "mean": 327122.0898789885,
+      "lo80": 295263.0602543896,
+      "hi80": 362418.7244913109,
+      "lo95": 279673.8363341371,
+      "hi95": 382620.2089170378,
+      "model": "drift"
+     },
+     {
+      "year": 2025,
+      "mean": 356879.4037165637,
+      "lo80": 306560.5012989928,
+      "hi80": 415457.6609100439,
+      "lo95": 282862.3266250937,
+      "hi95": 450264.6581348993,
+      "model": "drift"
+     },
+     {
+      "year": 2026,
+      "mean": 389343.6510026129,
+      "lo80": 320552.2652132207,
+      "hi80": 472897.8548169449,
+      "lo95": 289202.5113008511,
+      "hi95": 524160.3120740201,
+      "model": "drift"
+     }
+    ],
+    "damped_trend": [
+     {
+      "year": 2024,
+      "mean": 294646.9527060739,
+      "lo80": 277430.5236445221,
+      "hi80": 312931.7769309899,
+      "lo95": 268727.7270656246,
+      "hi95": 323066.1297476544,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2025,
+      "mean": 309053.9688315107,
+      "lo80": 290995.7275635388,
+      "hi80": 328232.8453762362,
+      "lo95": 281867.4002127661,
+      "hi95": 338862.7261556672,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2026,
+      "mean": 323027.3934772142,
+      "lo80": 304152.6750334754,
+      "hi80": 343073.4151037746,
+      "lo95": 294611.6236100386,
+      "hi95": 354183.9105262222,
+      "model": "damped_trend"
+     }
+    ],
+    "naive": [
+     {
+      "year": 2024,
+      "mean": 299846.0000000001,
+      "lo80": 272070.3004485983,
+      "hi80": 330457.3250654609,
+      "lo95": 258423.9384909112,
+      "hi95": 347907.4896893197,
+      "model": "naive"
+     },
+     {
+      "year": 2025,
+      "mean": 299846.0000000001,
+      "lo80": 261332.9862217591,
+      "hi80": 344034.7313817753,
+      "lo95": 242990.2386445345,
+      "hi95": 370005.0842269599,
+      "model": "naive"
+     },
+     {
+      "year": 2026,
+      "mean": 299846.0000000001,
+      "lo80": 253382.1733401991,
+      "hi80": 354830.1071492002,
+      "lo95": 231775.4863111988,
+      "hi95": 387908.2518471496,
+      "model": "naive"
+     }
+    ]
+   }
+  },
+  "enrolled": {
+   "history": [
+    {
+     "year": 2014,
+     "value": 33602.0
+    },
+    {
+     "year": 2015,
+     "value": 36300.0
+    },
+    {
+     "year": 2016,
+     "value": 37943.0
+    },
+    {
+     "year": 2017,
+     "value": 40301.0
+    },
+    {
+     "year": 2018,
+     "value": 38854.0
+    },
+    {
+     "year": 2019,
+     "value": 37853.0
+    },
+    {
+     "year": 2020,
+     "value": 36724.0
+    },
+    {
+     "year": 2021,
+     "value": 40147.0
+    },
+    {
+     "year": 2022,
+     "value": 43220.0
+    },
+    {
+     "year": 2023,
+     "value": 44304.0
+    }
+   ],
+   "backtest": [
+    {
+     "model": "damped_trend",
+     "h": 1,
+     "mape": 6.8771971614,
+     "n_forecasts": 4
+    },
+    {
+     "model": "damped_trend",
+     "h": 2,
+     "mape": 6.5946159814,
+     "n_forecasts": 3
+    },
+    {
+     "model": "drift",
+     "h": 1,
+     "mape": 4.5277401078,
+     "n_forecasts": 4
+    },
+    {
+     "model": "drift",
+     "h": 2,
+     "mape": 6.0815990201,
+     "n_forecasts": 3
+    },
+    {
+     "model": "linear_trend",
+     "h": 1,
+     "mape": 6.1319576474,
+     "n_forecasts": 4
+    },
+    {
+     "model": "linear_trend",
+     "h": 2,
+     "mape": 6.4925019207,
+     "n_forecasts": 3
+    },
+    {
+     "model": "naive",
+     "h": 1,
+     "mape": 5.2893290137,
+     "n_forecasts": 4
+    },
+    {
+     "model": "naive",
+     "h": 2,
+     "mape": 10.0423265591,
+     "n_forecasts": 3
+    }
+   ],
+   "model": "drift",
+   "forecast": [
+    {
+     "year": 2024,
+     "mean": 45686.1874560109,
+     "lo80": 42702.5733271105,
+     "hi80": 48878.2656791472,
+     "lo95": 41202.8466870258,
+     "hi95": 50657.3669562256,
+     "model": "drift"
+    },
+    {
+     "year": 2025,
+     "mean": 47111.4961237309,
+     "lo80": 42620.8577035634,
+     "hi80": 52075.2792553667,
+     "lo95": 40419.6159085312,
+     "hi95": 54911.2854520681,
+     "model": "drift"
+    },
+    {
+     "year": 2026,
+     "mean": 48581.2712902198,
+     "lo80": 42738.3215135778,
+     "hi80": 55223.0372319168,
+     "lo95": 39935.3397097451,
+     "hi95": 59099.0320184508,
+     "model": "drift"
+    }
+   ],
+   "alt_forecasts": {
+    "drift": [
+     {
+      "year": 2024,
+      "mean": 45686.1874560109,
+      "lo80": 42702.5733271105,
+      "hi80": 48878.2656791472,
+      "lo95": 41202.8466870258,
+      "hi95": 50657.3669562256,
+      "model": "drift"
+     },
+     {
+      "year": 2025,
+      "mean": 47111.4961237309,
+      "lo80": 42620.8577035634,
+      "hi80": 52075.2792553667,
+      "lo95": 40419.6159085312,
+      "hi95": 54911.2854520681,
+      "model": "drift"
+     },
+     {
+      "year": 2026,
+      "mean": 48581.2712902198,
+      "lo80": 42738.3215135778,
+      "hi80": 55223.0372319168,
+      "lo95": 39935.3397097451,
+      "hi95": 59099.0320184508,
+      "model": "drift"
+     }
+    ],
+    "damped_trend": [
+     {
+      "year": 2024,
+      "mean": 43658.6201688621,
+      "lo80": 41224.0269044678,
+      "hi80": 46236.9947377071,
+      "lo95": 39990.6789297596,
+      "hi95": 47662.9846269136,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2025,
+      "mean": 44528.8055784143,
+      "lo80": 42045.6870024259,
+      "hi80": 47158.571249551,
+      "lo95": 40787.756443485,
+      "hi95": 48612.9833835697,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2026,
+      "mean": 45398.4123714124,
+      "lo80": 42866.8007473804,
+      "hi80": 48079.5349760446,
+      "lo95": 41584.3039487566,
+      "hi95": 49562.3504576284,
+      "model": "damped_trend"
+     }
+    ],
+    "naive": [
+     {
+      "year": 2024,
+      "mean": 44304.0,
+      "lo80": 41554.4206380913,
+      "hi80": 47235.5139563838,
+      "lo95": 40168.6459479392,
+      "hi95": 48865.0879231517,
+      "model": "naive"
+     },
+     {
+      "year": 2025,
+      "mean": 44304.0,
+      "lo80": 40466.1089547977,
+      "hi80": 48505.8847192988,
+      "lo95": 38570.9224165085,
+      "hi95": 50889.2267289904,
+      "model": "naive"
+     },
+     {
+      "year": 2026,
+      "mean": 44304.0,
+      "lo80": 39650.3842634757,
+      "hi80": 49503.7930264926,
+      "lo95": 37388.1713113081,
+      "hi95": 52499.0751662233,
+      "model": "naive"
+     }
+    ]
+   }
+  },
+  "enroll_total": {
+   "history": [
+    {
+     "year": 2010,
+     "value": 281655.0
+    },
+    {
+     "year": 2011,
+     "value": 279753.0
+    },
+    {
+     "year": 2012,
+     "value": 271933.0
+    },
+    {
+     "year": 2013,
+     "value": 263387.0
+    },
+    {
+     "year": 2014,
+     "value": 255989.0
+    },
+    {
+     "year": 2015,
+     "value": 255259.0
+    },
+    {
+     "year": 2016,
+     "value": 254124.0
+    },
+    {
+     "year": 2017,
+     "value": 259717.0
+    },
+    {
+     "year": 2018,
+     "value": 255485.0
+    },
+    {
+     "year": 2019,
+     "value": 251940.0
+    },
+    {
+     "year": 2020,
+     "value": 244894.0
+    },
+    {
+     "year": 2021,
+     "value": 250201.0
+    },
+    {
+     "year": 2022,
+     "value": 252804.0
+    },
+    {
+     "year": 2023,
+     "value": 254447.0
+    }
+   ],
+   "backtest": [
+    {
+     "model": "damped_trend",
+     "h": 1,
+     "mape": 1.8309278488,
+     "n_forecasts": 8
+    },
+    {
+     "model": "damped_trend",
+     "h": 2,
+     "mape": 2.4335962049,
+     "n_forecasts": 7
+    },
+    {
+     "model": "drift",
+     "h": 1,
+     "mape": 1.8385634048,
+     "n_forecasts": 8
+    },
+    {
+     "model": "drift",
+     "h": 2,
+     "mape": 3.3237981335,
+     "n_forecasts": 7
+    },
+    {
+     "model": "linear_trend",
+     "h": 1,
+     "mape": 3.1535319299,
+     "n_forecasts": 8
+    },
+    {
+     "model": "linear_trend",
+     "h": 2,
+     "mape": 4.2848190396,
+     "n_forecasts": 7
+    },
+    {
+     "model": "naive",
+     "h": 1,
+     "mape": 1.5421614831,
+     "n_forecasts": 8
+    },
+    {
+     "model": "naive",
+     "h": 2,
+     "mape": 2.1647763667,
+     "n_forecasts": 7
+    }
+   ],
+   "model": "naive",
+   "forecast": [
+    {
+     "year": 2024,
+     "mean": 254446.9999999999,
+     "lo80": 248371.3358451964,
+     "hi80": 260671.2871623512,
+     "lo95": 245214.0213866427,
+     "hi95": 264027.6255121465,
+     "model": "naive"
+    },
+    {
+     "year": 2025,
+     "mean": 254446.9999999999,
+     "lo80": 245897.4046135645,
+     "hi80": 263293.8558694675,
+     "lo95": 241488.4305039762,
+     "hi95": 268100.9424504663,
+     "model": "naive"
+    },
+    {
+     "year": 2026,
+     "mean": 254446.9999999999,
+     "lo80": 244015.8120029729,
+     "hi80": 265324.1004243249,
+     "lo95": 238668.1101702247,
+     "hi95": 271269.0680075494,
+     "model": "naive"
+    }
+   ],
+   "alt_forecasts": {
+    "drift": [
+     {
+      "year": 2024,
+      "mean": 252466.3367805164,
+      "lo80": 246213.24283599,
+      "hi80": 258878.2409637964,
+      "lo95": 242965.9947246981,
+      "hi95": 262338.1567432733,
+      "model": "drift"
+     },
+     {
+      "year": 2025,
+      "mean": 250501.0914153956,
+      "lo80": 241471.1575262191,
+      "hi80": 259868.7041680779,
+      "lo95": 236823.5192089936,
+      "hi95": 264968.6019779464,
+      "model": "drift"
+     },
+     {
+      "year": 2026,
+      "mean": 248551.1438891644,
+      "lo80": 237272.5899421925,
+      "hi80": 260365.8144569635,
+      "lo95": 231510.7559611209,
+      "hi95": 266845.7924217863,
+      "model": "drift"
+     }
+    ],
+    "damped_trend": [
+     {
+      "year": 2024,
+      "mean": 249225.7373015452,
+      "lo80": 244810.2630305731,
+      "hi80": 253720.8504438467,
+      "lo95": 242504.6073427576,
+      "hi95": 256133.1465579425,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2025,
+      "mean": 248937.068501726,
+      "lo80": 244526.7084838061,
+      "hi80": 253426.9751491666,
+      "lo95": 242223.7233375236,
+      "hi95": 255836.4772053404,
+      "model": "damped_trend"
+     },
+     {
+      "year": 2026,
+      "mean": 248706.3742155013,
+      "lo80": 244300.1013272901,
+      "hi80": 253192.1200169857,
+      "lo95": 241999.2503831667,
+      "hi95": 255599.3891612632,
+      "model": "damped_trend"
+     }
+    ],
+    "naive": [
+     {
+      "year": 2024,
+      "mean": 254446.9999999999,
+      "lo80": 248371.3358451964,
+      "hi80": 260671.2871623512,
+      "lo95": 245214.0213866427,
+      "hi95": 264027.6255121465,
+      "model": "naive"
+     },
+     {
+      "year": 2025,
+      "mean": 254446.9999999999,
+      "lo80": 245897.4046135645,
+      "hi80": 263293.8558694675,
+      "lo95": 241488.4305039762,
+      "hi95": 268100.9424504663,
+      "model": "naive"
+     },
+     {
+      "year": 2026,
+      "mean": 254446.9999999999,
+      "lo80": 244015.8120029729,
+      "hi80": 265324.1004243249,
+      "lo95": 238668.1101702247,
+      "hi95": 271269.0680075494,
+      "model": "naive"
+     }
+    ]
+   }
+  }
+ },
+ "anomalies": [
+  {
+   "unitid": 106412,
+   "name": "University of Arkansas at Pine Bluff",
+   "year": 2016,
+   "apps": 6353.0,
+   "dprev": 0.3555737089,
+   "dnext": -0.3689147773
+  },
+  {
+   "unitid": 130934,
+   "name": "Delaware State University",
+   "year": 2021,
+   "apps": 4764.0,
+   "dprev": -0.8652183685,
+   "dnext": 0.4002739355
+  },
+  {
+   "unitid": 131520,
+   "name": "Howard University",
+   "year": 2022,
+   "apps": 19188.0,
+   "dprev": -0.426573527,
+   "dnext": 0.4582478077
+  },
+  {
+   "unitid": 133979,
+   "name": "Florida Memorial University",
+   "year": 2019,
+   "apps": 7827.0,
+   "dprev": 0.4089206692,
+   "dnext": -0.6891943542
+  },
+  {
+   "unitid": 140553,
+   "name": "Morehouse College",
+   "year": 2018,
+   "apps": 3554.0,
+   "dprev": 0.4140840241,
+   "dnext": -0.5600379367
+  },
+  {
+   "unitid": 140553,
+   "name": "Morehouse College",
+   "year": 2019,
+   "apps": 2030.0,
+   "dprev": -0.5600379367,
+   "dnext": 0.4730777171
+  },
+  {
+   "unitid": 140720,
+   "name": "Paine College",
+   "year": 2017,
+   "apps": 2591.0,
+   "dprev": -0.4369966852,
+   "dnext": 0.3524979577
+  },
+  {
+   "unitid": 140720,
+   "name": "Paine College",
+   "year": 2021,
+   "apps": 846.0,
+   "dprev": -1.0439538761,
+   "dnext": 1.3617642649
+  },
+  {
+   "unitid": 140720,
+   "name": "Paine College",
+   "year": 2022,
+   "apps": 3302.0,
+   "dprev": 1.3617642649,
+   "dnext": -0.382265684
+  },
+  {
+   "unitid": 158802,
+   "name": "Dillard University",
+   "year": 2019,
+   "apps": 9203.0,
+   "dprev": 0.4252731684,
+   "dnext": -0.4646069387
+  },
+  {
+   "unitid": 160630,
+   "name": "Southern University at New Orleans",
+   "year": 2020,
+   "apps": 2261.0,
+   "dprev": 0.7999338441,
+   "dnext": -0.5396917572
+  },
+  {
+   "unitid": 160630,
+   "name": "Southern University at New Orleans",
+   "year": 2022,
+   "apps": 928.0,
+   "dprev": -0.3508389823,
+   "dnext": 1.1463071625
+  },
+  {
+   "unitid": 162283,
+   "name": "Coppin State University",
+   "year": 2019,
+   "apps": 9789.0,
+   "dprev": 0.4638320903,
+   "dnext": -0.5108937297
+  },
+  {
+   "unitid": 175342,
+   "name": "Alcorn State University",
+   "year": 2015,
+   "apps": 3010.0,
+   "dprev": 0.3705341861,
+   "dnext": -0.3705341861
+  },
+  {
+   "unitid": 175342,
+   "name": "Alcorn State University",
+   "year": 2016,
+   "apps": 2078.0,
+   "dprev": -0.3705341861,
+   "dnext": 0.511018098
+  },
+  {
+   "unitid": 175342,
+   "name": "Alcorn State University",
+   "year": 2021,
+   "apps": 4819.0,
+   "dprev": -0.3510981024,
+   "dnext": 0.336679727
+  },
+  {
+   "unitid": 199157,
+   "name": "North Carolina Central University",
+   "year": 2018,
+   "apps": 13019.0,
+   "dprev": 0.6686400552,
+   "dnext": -0.4488298903
+  },
+  {
+   "unitid": 199582,
+   "name": "Saint Augustine's University",
+   "year": 2019,
+   "apps": 3086.0,
+   "dprev": -0.4127832639,
+   "dnext": 0.6458707761
+  },
+  {
+   "unitid": 199643,
+   "name": "Shaw University",
+   "year": 2019,
+   "apps": 4311.0,
+   "dprev": -1.0367352398,
+   "dnext": 0.4008926973
+  },
+  {
+   "unitid": 199643,
+   "name": "Shaw University",
+   "year": 2020,
+   "apps": 6437.0,
+   "dprev": 0.4008926973,
+   "dnext": -0.9721158365
+  },
+  {
+   "unitid": 220181,
+   "name": "Fisk University",
+   "year": 2018,
+   "apps": 1894.0,
+   "dprev": -0.3912855015,
+   "dnext": 0.4711908862
+  },
+  {
+   "unitid": 220181,
+   "name": "Fisk University",
+   "year": 2020,
+   "apps": 6345.0,
+   "dprev": 0.7377852202,
+   "dnext": -0.393480474
+  },
+  {
+   "unitid": 220181,
+   "name": "Fisk University",
+   "year": 2021,
+   "apps": 4281.0,
+   "dprev": -0.393480474,
+   "dnext": 0.5292945234
+  },
+  {
+   "unitid": 220604,
+   "name": "Le Moyne-Owen College",
+   "year": 2022,
+   "apps": 451.0,
+   "dprev": 0.4660204419,
+   "dnext": -0.7548810648
+  },
+  {
+   "unitid": 227429,
+   "name": "Paul Quinn College",
+   "year": 2015,
+   "apps": 3242.0,
+   "dprev": 1.0745367696,
+   "dnext": -0.8570096838
+  },
+  {
+   "unitid": 232265,
+   "name": "Hampton University",
+   "year": 2018,
+   "apps": 19733.0,
+   "dprev": 0.4866106382,
+   "dnext": -0.7256465001
+  },
+  {
+   "unitid": 234164,
+   "name": "Virginia Union University",
+   "year": 2017,
+   "apps": 4296.0,
+   "dprev": -0.3383990835,
+   "dnext": 0.3981447733
+  },
+  {
+   "unitid": 234164,
+   "name": "Virginia Union University",
+   "year": 2018,
+   "apps": 6397.0,
+   "dprev": 0.3981447733,
+   "dnext": -0.4250395295
+  },
+  {
+   "unitid": 234164,
+   "name": "Virginia Union University",
+   "year": 2019,
+   "apps": 4182.0,
+   "dprev": -0.4250395295,
+   "dnext": 0.3950491819
+  },
+  {
+   "unitid": 234164,
+   "name": "Virginia Union University",
+   "year": 2020,
+   "apps": 6208.0,
+   "dprev": 0.3950491819,
+   "dnext": -0.4380455456
+  },
+  {
+   "unitid": 243665,
+   "name": "University of the Virgin Islands",
+   "year": 2016,
+   "apps": 1789.0,
+   "dprev": 0.4918161005,
+   "dnext": -0.688129049
+  }
+ ],
+ "concentration": {
+  "top": [
+   {
+    "unitid": 159009,
+    "name": "Grambling State University",
+    "change": 21412.0,
+    "start": 3109.0,
+    "end": 24521.0,
+    "share_of_total": 0.1417168575
+   },
+   {
+    "unitid": 199102,
+    "name": "North Carolina A & T State University",
+    "change": 15634.0,
+    "start": 15083.0,
+    "end": 30717.0,
+    "share_of_total": 0.1034747501
+   },
+   {
+    "unitid": 163453,
+    "name": "Morgan State University",
+    "change": 14586.0,
+    "start": 8155.0,
+    "end": 22741.0,
+    "share_of_total": 0.096538487
+   },
+   {
+    "unitid": 133650,
+    "name": "Florida Agricultural and Mechanical University",
+    "change": 12444.0,
+    "start": 10269.0,
+    "end": 22713.0,
+    "share_of_total": 0.0823615064
+   },
+   {
+    "unitid": 138947,
+    "name": "Clark Atlanta University",
+    "change": 11189.0,
+    "start": 16483.0,
+    "end": 27672.0,
+    "share_of_total": 0.0740551989
+   },
+   {
+    "unitid": 131520,
+    "name": "Howard University",
+    "change": 9336.0,
+    "start": 21006.0,
+    "end": 30342.0,
+    "share_of_total": 0.0617909855
+   },
+   {
+    "unitid": 206491,
+    "name": "Wilberforce University",
+    "change": 9117.0,
+    "start": 3544.0,
+    "end": 12661.0,
+    "share_of_total": 0.0603415183
+   },
+   {
+    "unitid": 218733,
+    "name": "South Carolina State University",
+    "change": 7199.0,
+    "start": 2631.0,
+    "end": 9830.0,
+    "share_of_total": 0.0476470978
+   },
+   {
+    "unitid": 199643,
+    "name": "Shaw University",
+    "change": 6388.0,
+    "start": 4311.0,
+    "end": 10699.0,
+    "share_of_total": 0.0422794361
+   },
+   {
+    "unitid": 133526,
+    "name": "Edward Waters University",
+    "change": 6361.0,
+    "start": 3444.0,
+    "end": 9805.0,
+    "share_of_total": 0.0421007347
+   }
+  ],
+  "total_change": 151090.0,
+  "top5_share": 0.49814679992057714,
+  "n_growing": 39,
+  "n": 58
+ },
+ "median_growth_apps": {
+  "HBCU": 0.3434918383636658,
+  "Matched peers": 0.034789391575662965,
+  "All non-HBCU 4-year": 0.12503397662408267
+ },
+ "median_growth_enrolled": {
+  "HBCU": 0.12557697913630117,
+  "Matched peers": -0.07360861759425497,
+  "All non-HBCU 4-year": -0.0028943560057886897
+ },
+ "provisional_years": [
+  2023
+ ],
+ "institutions": [
+  {
+   "unitid": 100654,
+   "name": "Alabama A & M University",
+   "state": "AL",
+   "sector_label": "Public 4-year",
+   "apps_2014": 9901.0,
+   "apps_2015": 7901.0,
+   "apps_2016": 7043.0,
+   "apps_2017": 8610.0,
+   "apps_2018": 9638.0,
+   "apps_2019": 9579.0,
+   "apps_2020": 9855.0,
+   "apps_2021": 6560.0,
+   "apps_2022": 8907.0,
+   "apps_2023": 15628.0,
+   "growth_19_23": 0.6314855413,
+   "admit_rate": 0.6622088559,
+   "yield_rate": 0.1890037685,
+   "enrolled": 1956.0,
+   "enroll_total": 6614.0
+  },
+  {
+   "unitid": 100724,
+   "name": "Alabama State University",
+   "state": "AL",
+   "sector_label": "Public 4-year",
+   "apps_2014": 7673.0,
+   "apps_2015": 8356.0,
+   "apps_2016": 9053.0,
+   "apps_2017": 6842.0,
+   "apps_2018": 7783.0,
+   "apps_2019": 6674.0,
+   "apps_2020": 7027.0,
+   "apps_2021": 5974.0,
+   "apps_2022": 6731.0,
+   "apps_2023": 5346.0,
+   "growth_19_23": -0.1989811208,
+   "admit_rate": 0.956416012,
+   "yield_rate": 0.1859964796,
+   "enrolled": 951.0,
+   "enroll_total": 3870.0
+  },
+  {
+   "unitid": 101912,
+   "name": "Oakwood University",
+   "state": "AL",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 2108.0,
+   "apps_2015": 1992.0,
+   "apps_2016": 2177.0,
+   "apps_2017": 2473.0,
+   "apps_2018": 1706.0,
+   "apps_2019": 1775.0,
+   "apps_2020": 1135.0,
+   "apps_2021": 881.0,
+   "apps_2022": 1446.0,
+   "apps_2023": 2370.0,
+   "growth_19_23": 0.3352112676,
+   "admit_rate": 0.5050632911,
+   "yield_rate": 0.2422723475,
+   "enrolled": 290.0,
+   "enroll_total": 1319.0
+  },
+  {
+   "unitid": 102270,
+   "name": "Stillman College",
+   "state": "AL",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 4301.0,
+   "apps_2015": 5349.0,
+   "apps_2016": 4325.0,
+   "apps_2017": 5123.0,
+   "apps_2018": 3265.0,
+   "apps_2019": 2697.0,
+   "apps_2020": 1230.0,
+   "apps_2021": 1190.0,
+   "apps_2022": 1791.0,
+   "apps_2023": 2440.0,
+   "growth_19_23": -0.0952910641,
+   "admit_rate": 0.7422131148,
+   "yield_rate": 0.1104362231,
+   "enrolled": 200.0,
+   "enroll_total": 779.0
+  },
+  {
+   "unitid": 102377,
+   "name": "Tuskegee University",
+   "state": "AL",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 7434.0,
+   "apps_2015": 7529.0,
+   "apps_2016": 10342.0,
+   "apps_2017": 10960.0,
+   "apps_2018": 11833.0,
+   "apps_2019": 10750.0,
+   "apps_2020": 11113.0,
+   "apps_2021": 8597.0,
+   "apps_2022": 12043.0,
+   "apps_2023": 11742.0,
+   "growth_19_23": 0.0922790698,
+   "admit_rate": 0.3142565151,
+   "yield_rate": 0.2327913279,
+   "enrolled": 859.0,
+   "enroll_total": 2846.0
+  },
+  {
+   "unitid": 106412,
+   "name": "University of Arkansas at Pine Bluff",
+   "state": "AR",
+   "sector_label": "Public 4-year",
+   "apps_2014": 3508.0,
+   "apps_2015": 4452.0,
+   "apps_2016": 6353.0,
+   "apps_2017": 4393.0,
+   "apps_2018": 5508.0,
+   "apps_2019": 5136.0,
+   "apps_2020": 5464.0,
+   "apps_2021": 4699.0,
+   "apps_2022": 4183.0,
+   "apps_2023": 3792.0,
+   "growth_19_23": -0.261682243,
+   "admit_rate": 0.5754219409,
+   "yield_rate": 0.1883593034,
+   "enrolled": 411.0,
+   "enroll_total": 2100.0
+  },
+  {
+   "unitid": 130934,
+   "name": "Delaware State University",
+   "state": "DE",
+   "sector_label": "Public 4-year",
+   "apps_2014": 7191.0,
+   "apps_2015": 8141.0,
+   "apps_2016": 8529.0,
+   "apps_2017": 7636.0,
+   "apps_2018": 7000.0,
+   "apps_2019": 9084.0,
+   "apps_2020": 11317.0,
+   "apps_2021": 4764.0,
+   "apps_2022": 7109.0,
+   "apps_2023": 7542.0,
+   "growth_19_23": -0.1697490092,
+   "admit_rate": 0.6166799257,
+   "yield_rate": 0.302085573,
+   "enrolled": 1405.0,
+   "enroll_total": 5828.0
+  },
+  {
+   "unitid": 131520,
+   "name": "Howard University",
+   "state": "DC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 13760.0,
+   "apps_2015": 15163.0,
+   "apps_2016": 18225.0,
+   "apps_2017": 16815.0,
+   "apps_2018": 20946.0,
+   "apps_2019": 21006.0,
+   "apps_2020": 24325.0,
+   "apps_2021": 29396.0,
+   "apps_2022": 19188.0,
+   "apps_2023": 30342.0,
+   "growth_19_23": 0.4444444444,
+   "admit_rate": 0.3489222859,
+   "yield_rate": 0.2142249929,
+   "enrolled": 2268.0,
+   "enroll_total": 13416.0
+  },
+  {
+   "unitid": 133526,
+   "name": "Edward Waters University",
+   "state": "FL",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 2100.0,
+   "apps_2015": 3353.0,
+   "apps_2016": 3759.0,
+   "apps_2017": 2923.0,
+   "apps_2018": 3617.0,
+   "apps_2019": 3444.0,
+   "apps_2020": 5364.0,
+   "apps_2021": 6254.0,
+   "apps_2022": 8988.0,
+   "apps_2023": 9805.0,
+   "growth_19_23": 1.8469802555,
+   "admit_rate": 0.8481387047,
+   "yield_rate": 0.037999038,
+   "enrolled": 316.0,
+   "enroll_total": 1175.0
+  },
+  {
+   "unitid": 133650,
+   "name": "Florida Agricultural and Mechanical University",
+   "state": "FL",
+   "sector_label": "Public 4-year",
+   "apps_2014": 5017.0,
+   "apps_2015": 5832.0,
+   "apps_2016": 6988.0,
+   "apps_2017": 7533.0,
+   "apps_2018": 8976.0,
+   "apps_2019": 10269.0,
+   "apps_2020": 9472.0,
+   "apps_2021": 8717.0,
+   "apps_2022": 12372.0,
+   "apps_2023": 22713.0,
+   "growth_19_23": 1.2118025124,
+   "admit_rate": 0.211200634,
+   "yield_rate": 0.2899728997,
+   "enrolled": 1391.0,
+   "enroll_total": 9265.0
+  },
+  {
+   "unitid": 133979,
+   "name": "Florida Memorial University",
+   "state": "FL",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 5195.0,
+   "apps_2015": 5101.0,
+   "apps_2016": 5560.0,
+   "apps_2017": 6802.0,
+   "apps_2018": 5200.0,
+   "apps_2019": 7827.0,
+   "apps_2020": 3929.0,
+   "apps_2021": 3501.0,
+   "apps_2022": 11931.0,
+   "apps_2023": 12750.0,
+   "growth_19_23": 0.6289766194,
+   "admit_rate": 0.7431372549,
+   "yield_rate": 0.0484432718,
+   "enrolled": 459.0,
+   "enroll_total": 1365.0
+  },
+  {
+   "unitid": 138947,
+   "name": "Clark Atlanta University",
+   "state": "GA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 5140.0,
+   "apps_2015": 8611.0,
+   "apps_2016": 10733.0,
+   "apps_2017": 13940.0,
+   "apps_2018": 14942.0,
+   "apps_2019": 16483.0,
+   "apps_2020": 15613.0,
+   "apps_2021": 16718.0,
+   "apps_2022": 16153.0,
+   "apps_2023": 27672.0,
+   "growth_19_23": 0.678820603,
+   "admit_rate": 0.6462850535,
+   "yield_rate": 0.0597740998,
+   "enrolled": 1069.0,
+   "enroll_total": 4135.0
+  },
+  {
+   "unitid": 139719,
+   "name": "Fort Valley State University",
+   "state": "GA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2228.0,
+   "apps_2015": 4925.0,
+   "apps_2016": 6374.0,
+   "apps_2017": 3527.0,
+   "apps_2018": 3217.0,
+   "apps_2019": 3059.0,
+   "apps_2020": 5693.0,
+   "apps_2021": 5403.0,
+   "apps_2022": 6247.0,
+   "apps_2023": 5080.0,
+   "growth_19_23": 0.6606734227,
+   "admit_rate": 0.6279527559,
+   "yield_rate": 0.2326018809,
+   "enrolled": 742.0,
+   "enroll_total": 2763.0
+  },
+  {
+   "unitid": 140553,
+   "name": "Morehouse College",
+   "state": "GA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 1678.0,
+   "apps_2015": 2288.0,
+   "apps_2016": 3186.0,
+   "apps_2017": 2349.0,
+   "apps_2018": 3554.0,
+   "apps_2019": 2030.0,
+   "apps_2020": 3258.0,
+   "apps_2021": 3777.0,
+   "apps_2022": 5221.0,
+   "apps_2023": 5610.0,
+   "growth_19_23": 1.763546798,
+   "admit_rate": 0.5139037433,
+   "yield_rate": 0.2365591398,
+   "enrolled": 682.0,
+   "enroll_total": 2738.0
+  },
+  {
+   "unitid": 140720,
+   "name": "Paine College",
+   "state": "GA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 4537.0,
+   "apps_2015": 3790.0,
+   "apps_2016": 4011.0,
+   "apps_2017": 2591.0,
+   "apps_2018": 3686.0,
+   "apps_2019": 3160.0,
+   "apps_2020": 2403.0,
+   "apps_2021": 846.0,
+   "apps_2022": 3302.0,
+   "apps_2023": 2253.0,
+   "growth_19_23": -0.2870253165,
+   "admit_rate": 0.8335552597,
+   "yield_rate": 0.0638977636,
+   "enrolled": 120.0,
+   "enroll_total": 344.0
+  },
+  {
+   "unitid": 141060,
+   "name": "Spelman College",
+   "state": "GA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 4324.0,
+   "apps_2015": 5051.0,
+   "apps_2016": 7864.0,
+   "apps_2017": 8344.0,
+   "apps_2018": 9451.0,
+   "apps_2019": 9106.0,
+   "apps_2020": 9118.0,
+   "apps_2021": 11176.0,
+   "apps_2022": 13649.0,
+   "apps_2023": 10610.0,
+   "growth_19_23": 0.1651658247,
+   "admit_rate": 0.3409048068,
+   "yield_rate": 0.2009953,
+   "enrolled": 727.0,
+   "enroll_total": 3633.0
+  },
+  {
+   "unitid": 157058,
+   "name": "Kentucky State University",
+   "state": "KY",
+   "sector_label": "Public 4-year",
+   "apps_2014": 6540.0,
+   "apps_2015": 4768.0,
+   "apps_2016": 3384.0,
+   "apps_2017": 2078.0,
+   "apps_2018": 1660.0,
+   "apps_2019": 2186.0,
+   "apps_2020": 3377.0,
+   "apps_2021": 2779.0,
+   "apps_2022": 2870.0,
+   "apps_2023": 2001.0,
+   "growth_19_23": -0.0846294602,
+   "admit_rate": 0.9255372314,
+   "yield_rate": 0.1862850972,
+   "enrolled": 345.0,
+   "enroll_total": 1689.0
+  },
+  {
+   "unitid": 158802,
+   "name": "Dillard University",
+   "state": "LA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 6142.0,
+   "apps_2015": 4615.0,
+   "apps_2016": 5795.0,
+   "apps_2017": 6445.0,
+   "apps_2018": 6015.0,
+   "apps_2019": 9203.0,
+   "apps_2020": 5783.0,
+   "apps_2021": 6188.0,
+   "apps_2022": 5052.0,
+   "apps_2023": 8065.0,
+   "growth_19_23": -0.1236553298,
+   "admit_rate": 0.405083695,
+   "yield_rate": 0.0759106214,
+   "enrolled": 248.0,
+   "enroll_total": 1122.0
+  },
+  {
+   "unitid": 159009,
+   "name": "Grambling State University",
+   "state": "LA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2894.0,
+   "apps_2015": 3584.0,
+   "apps_2016": 6340.0,
+   "apps_2017": 7232.0,
+   "apps_2018": 3275.0,
+   "apps_2019": 3109.0,
+   "apps_2020": 8153.0,
+   "apps_2021": 7676.0,
+   "apps_2022": 10732.0,
+   "apps_2023": 24521.0,
+   "growth_19_23": 6.887101962,
+   "admit_rate": 0.2367766404,
+   "yield_rate": 0.1577678264,
+   "enrolled": 916.0,
+   "enroll_total": 5114.0
+  },
+  {
+   "unitid": 160621,
+   "name": "Southern University and A & M College",
+   "state": "LA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 3003.0,
+   "apps_2015": 2505.0,
+   "apps_2016": 3816.0,
+   "apps_2017": 5307.0,
+   "apps_2018": 11245.0,
+   "apps_2019": 10563.0,
+   "apps_2020": 6935.0,
+   "apps_2021": 8551.0,
+   "apps_2022": 10609.0,
+   "apps_2023": 12221.0,
+   "growth_19_23": 0.156962984,
+   "admit_rate": 0.4987316914,
+   "yield_rate": 0.2807219032,
+   "enrolled": 1711.0,
+   "enroll_total": 8249.0
+  },
+  {
+   "unitid": 160630,
+   "name": "Southern University at New Orleans",
+   "state": "LA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 1609.0,
+   "apps_2015": 1795.0,
+   "apps_2016": 1907.0,
+   "apps_2017": 1650.0,
+   "apps_2018": 1047.0,
+   "apps_2019": 1016.0,
+   "apps_2020": 2261.0,
+   "apps_2021": 1318.0,
+   "apps_2022": 928.0,
+   "apps_2023": 2920.0,
+   "growth_19_23": 1.874015748,
+   "admit_rate": 0.6020547945,
+   "yield_rate": 0.0875995449,
+   "enrolled": 154.0,
+   "enroll_total": 2059.0
+  },
+  {
+   "unitid": 160904,
+   "name": "Xavier University of Louisiana",
+   "state": "LA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 3963.0,
+   "apps_2015": 4847.0,
+   "apps_2016": 6609.0,
+   "apps_2017": 7165.0,
+   "apps_2018": 8352.0,
+   "apps_2019": 9291.0,
+   "apps_2020": 9517.0,
+   "apps_2021": 6575.0,
+   "apps_2022": 8803.0,
+   "apps_2023": 9608.0,
+   "growth_19_23": 0.0341190399,
+   "admit_rate": 0.7447960033,
+   "yield_rate": 0.0967020682,
+   "enrolled": 692.0,
+   "enroll_total": 3181.0
+  },
+  {
+   "unitid": 162007,
+   "name": "Bowie State University",
+   "state": "MD",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2953.0,
+   "apps_2015": 2671.0,
+   "apps_2016": 6735.0,
+   "apps_2017": 10816.0,
+   "apps_2018": 10601.0,
+   "apps_2019": 4849.0,
+   "apps_2020": 5168.0,
+   "apps_2021": 4978.0,
+   "apps_2022": 5445.0,
+   "apps_2023": 6245.0,
+   "growth_19_23": 0.2878944112,
+   "admit_rate": 0.8353883106,
+   "yield_rate": 0.1899559134,
+   "enrolled": 991.0,
+   "enroll_total": 6408.0
+  },
+  {
+   "unitid": 162283,
+   "name": "Coppin State University",
+   "state": "MD",
+   "sector_label": "Public 4-year",
+   "apps_2014": 4372.0,
+   "apps_2015": 4453.0,
+   "apps_2016": 4612.0,
+   "apps_2017": 6598.0,
+   "apps_2018": 6156.0,
+   "apps_2019": 9789.0,
+   "apps_2020": 5873.0,
+   "apps_2021": 2450.0,
+   "apps_2022": 3299.0,
+   "apps_2023": 4703.0,
+   "growth_19_23": -0.5195627745,
+   "admit_rate": 0.4956410802,
+   "yield_rate": 0.1746031746,
+   "enrolled": 407.0,
+   "enroll_total": 2101.0
+  },
+  {
+   "unitid": 163338,
+   "name": "University of Maryland Eastern Shore",
+   "state": "MD",
+   "sector_label": "Public 4-year",
+   "apps_2014": 4141.0,
+   "apps_2015": 7249.0,
+   "apps_2016": 10231.0,
+   "apps_2017": 7827.0,
+   "apps_2018": 4923.0,
+   "apps_2019": 3929.0,
+   "apps_2020": 8511.0,
+   "apps_2021": 7625.0,
+   "apps_2022": 6724.0,
+   "apps_2023": 8032.0,
+   "growth_19_23": 1.0442860779,
+   "admit_rate": 0.9036354582,
+   "yield_rate": 0.1003031138,
+   "enrolled": 728.0,
+   "enroll_total": 2844.0
+  },
+  {
+   "unitid": 163453,
+   "name": "Morgan State University",
+   "state": "MD",
+   "sector_label": "Public 4-year",
+   "apps_2014": 4808.0,
+   "apps_2015": 5090.0,
+   "apps_2016": 6116.0,
+   "apps_2017": 7247.0,
+   "apps_2018": 8631.0,
+   "apps_2019": 8155.0,
+   "apps_2020": 9623.0,
+   "apps_2021": 15564.0,
+   "apps_2022": 16845.0,
+   "apps_2023": 22741.0,
+   "growth_19_23": 1.7885959534,
+   "admit_rate": 0.8295589464,
+   "yield_rate": 0.1209647495,
+   "enrolled": 2282.0,
+   "enroll_total": 9808.0
+  },
+  {
+   "unitid": 175342,
+   "name": "Alcorn State University",
+   "state": "MS",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2078.0,
+   "apps_2015": 3010.0,
+   "apps_2016": 2078.0,
+   "apps_2017": 3464.0,
+   "apps_2018": 4314.0,
+   "apps_2019": 5236.0,
+   "apps_2020": 6846.0,
+   "apps_2021": 4819.0,
+   "apps_2022": 6748.0,
+   "apps_2023": 7511.0,
+   "growth_19_23": 0.4344919786,
+   "admit_rate": 0.2465716948,
+   "yield_rate": 0.2726781857,
+   "enrolled": 505.0,
+   "enroll_total": 2894.0
+  },
+  {
+   "unitid": 175856,
+   "name": "Jackson State University",
+   "state": "MS",
+   "sector_label": "Public 4-year",
+   "apps_2014": 5588.0,
+   "apps_2015": 8035.0,
+   "apps_2016": 9390.0,
+   "apps_2017": 6282.0,
+   "apps_2018": 7680.0,
+   "apps_2019": 8396.0,
+   "apps_2020": 9551.0,
+   "apps_2021": 7889.0,
+   "apps_2022": 12583.0,
+   "apps_2023": 14141.0,
+   "growth_19_23": 0.6842544069,
+   "admit_rate": 0.9103316597,
+   "yield_rate": 0.0759729667,
+   "enrolled": 978.0,
+   "enroll_total": 6564.0
+  },
+  {
+   "unitid": 176044,
+   "name": "Mississippi Valley State University",
+   "state": "MS",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2473.0,
+   "apps_2015": 2310.0,
+   "apps_2016": 2605.0,
+   "apps_2017": 2310.0,
+   "apps_2018": 2540.0,
+   "apps_2019": 2837.0,
+   "apps_2020": 3351.0,
+   "apps_2021": 3155.0,
+   "apps_2022": 2436.0,
+   "apps_2023": 3411.0,
+   "growth_19_23": 0.2023264011,
+   "admit_rate": 0.5115801818,
+   "yield_rate": 0.1896848138,
+   "enrolled": 331.0,
+   "enroll_total": 2196.0
+  },
+  {
+   "unitid": 176318,
+   "name": "Rust College",
+   "state": "MS",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 5189.0,
+   "apps_2015": 5307.0,
+   "apps_2016": 5337.0,
+   "apps_2017": 5414.0,
+   "apps_2018": 5558.0,
+   "apps_2019": 4852.0,
+   "apps_2020": 2158.0,
+   "apps_2021": 2609.0,
+   "apps_2022": 2467.0,
+   "apps_2023": 1715.0,
+   "growth_19_23": -0.6465375103,
+   "admit_rate": 0.3469387755,
+   "yield_rate": 0.1731092437,
+   "enrolled": 103.0,
+   "enroll_total": 429.0
+  },
+  {
+   "unitid": 176406,
+   "name": "Tougaloo College",
+   "state": "MS",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 2551.0,
+   "apps_2015": 2321.0,
+   "apps_2016": 2284.0,
+   "apps_2017": 2227.0,
+   "apps_2018": 1934.0,
+   "apps_2019": 2020.0,
+   "apps_2020": 1844.0,
+   "apps_2021": 3295.0,
+   "apps_2022": 2817.0,
+   "apps_2023": 1976.0,
+   "growth_19_23": -0.0217821782,
+   "admit_rate": 0.5318825911,
+   "yield_rate": 0.1227402474,
+   "enrolled": 129.0,
+   "enroll_total": 725.0
+  },
+  {
+   "unitid": 197993,
+   "name": "Bennett College",
+   "state": "NC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 1560.0,
+   "apps_2015": 1478.0,
+   "apps_2016": 1492.0,
+   "apps_2017": 2150.0,
+   "apps_2018": 3938.0,
+   "apps_2019": 4384.0,
+   "apps_2020": 2021.0,
+   "apps_2021": 1218.0,
+   "apps_2022": 1042.0,
+   "apps_2023": 723.0,
+   "growth_19_23": -0.8350821168,
+   "admit_rate": 0.3360995851,
+   "yield_rate": 0.2016460905,
+   "enrolled": 49.0,
+   "enroll_total": 195.0
+  },
+  {
+   "unitid": 198507,
+   "name": "Elizabeth City State University",
+   "state": "NC",
+   "sector_label": "Public 4-year",
+   "apps_2014": 1504.0,
+   "apps_2015": 1531.0,
+   "apps_2016": 1566.0,
+   "apps_2017": 2677.0,
+   "apps_2018": 2486.0,
+   "apps_2019": 2549.0,
+   "apps_2020": 2578.0,
+   "apps_2021": 3373.0,
+   "apps_2022": 3927.0,
+   "apps_2023": 5360.0,
+   "growth_19_23": 1.102785406,
+   "admit_rate": 0.7048507463,
+   "yield_rate": 0.0918475384,
+   "enrolled": 347.0,
+   "enroll_total": 2165.0
+  },
+  {
+   "unitid": 198543,
+   "name": "Fayetteville State University",
+   "state": "NC",
+   "sector_label": "Public 4-year",
+   "apps_2014": 4110.0,
+   "apps_2015": 3943.0,
+   "apps_2016": 4611.0,
+   "apps_2017": 3859.0,
+   "apps_2018": 4130.0,
+   "apps_2019": 4858.0,
+   "apps_2020": 4611.0,
+   "apps_2021": 4135.0,
+   "apps_2022": 4116.0,
+   "apps_2023": 5043.0,
+   "growth_19_23": 0.038081515,
+   "admit_rate": 0.7989292088,
+   "yield_rate": 0.2002978407,
+   "enrolled": 807.0,
+   "enroll_total": 6847.0
+  },
+  {
+   "unitid": 198756,
+   "name": "Johnson C Smith University",
+   "state": "NC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 3801.0,
+   "apps_2015": 4346.0,
+   "apps_2016": 5841.0,
+   "apps_2017": 6657.0,
+   "apps_2018": 6369.0,
+   "apps_2019": 6168.0,
+   "apps_2020": 7160.0,
+   "apps_2021": 2634.0,
+   "apps_2022": 2306.0,
+   "apps_2023": 4273.0,
+   "growth_19_23": -0.307230869,
+   "admit_rate": 0.4287385912,
+   "yield_rate": 0.1544759825,
+   "enrolled": 283.0,
+   "enroll_total": 1102.0
+  },
+  {
+   "unitid": 198862,
+   "name": "Livingstone College",
+   "state": "NC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 4420.0,
+   "apps_2015": 4574.0,
+   "apps_2016": 6565.0,
+   "apps_2017": 7295.0,
+   "apps_2018": 6873.0,
+   "apps_2019": 6084.0,
+   "apps_2020": 5395.0,
+   "apps_2021": 3811.0,
+   "apps_2022": 4074.0,
+   "apps_2023": 4748.0,
+   "growth_19_23": -0.2195923734,
+   "admit_rate": 0.7409435552,
+   "yield_rate": 0.0764638999,
+   "enrolled": 269.0,
+   "enroll_total": 814.0
+  },
+  {
+   "unitid": 199102,
+   "name": "North Carolina A & T State University",
+   "state": "NC",
+   "sector_label": "Public 4-year",
+   "apps_2014": 7075.0,
+   "apps_2015": 6010.0,
+   "apps_2016": 10367.0,
+   "apps_2017": 10661.0,
+   "apps_2018": 11088.0,
+   "apps_2019": 15083.0,
+   "apps_2020": 16366.0,
+   "apps_2021": 21528.0,
+   "apps_2022": 25762.0,
+   "apps_2023": 30717.0,
+   "growth_19_23": 1.0365311941,
+   "admit_rate": 0.4617312889,
+   "yield_rate": 0.1942466333,
+   "enrolled": 2755.0,
+   "enroll_total": 13885.0
+  },
+  {
+   "unitid": 199157,
+   "name": "North Carolina Central University",
+   "state": "NC",
+   "sector_label": "Public 4-year",
+   "apps_2014": 11246.0,
+   "apps_2015": 7651.0,
+   "apps_2016": 8613.0,
+   "apps_2017": 6671.0,
+   "apps_2018": 13019.0,
+   "apps_2019": 8311.0,
+   "apps_2020": 7496.0,
+   "apps_2021": 8244.0,
+   "apps_2022": 8423.0,
+   "apps_2023": 14192.0,
+   "growth_19_23": 0.707616412,
+   "admit_rate": 0.9048759865,
+   "yield_rate": 0.1140788039,
+   "enrolled": 1465.0,
+   "enroll_total": 7965.0
+  },
+  {
+   "unitid": 199582,
+   "name": "Saint Augustine's University",
+   "state": "NC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 2233.0,
+   "apps_2015": 2581.0,
+   "apps_2016": 3789.0,
+   "apps_2017": 3688.0,
+   "apps_2018": 4663.0,
+   "apps_2019": 3086.0,
+   "apps_2020": 5887.0,
+   "apps_2021": 5633.0,
+   "apps_2022": 4918.0,
+   "apps_2023": 3160.0,
+   "growth_19_23": 0.0239792612,
+   "admit_rate": 0.5873417722,
+   "yield_rate": 0.0872844828,
+   "enrolled": 162.0,
+   "enroll_total": 943.0
+  },
+  {
+   "unitid": 199643,
+   "name": "Shaw University",
+   "state": "NC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 5766.0,
+   "apps_2015": 5030.0,
+   "apps_2016": 9608.0,
+   "apps_2017": 12060.0,
+   "apps_2018": 12157.0,
+   "apps_2019": 4311.0,
+   "apps_2020": 6437.0,
+   "apps_2021": 2435.0,
+   "apps_2022": 2435.0,
+   "apps_2023": 10699.0,
+   "growth_19_23": 1.4817907678,
+   "admit_rate": 0.3047948406,
+   "yield_rate": 0.0570377185,
+   "enrolled": 186.0,
+   "enroll_total": 962.0
+  },
+  {
+   "unitid": 199999,
+   "name": "Winston-Salem State University",
+   "state": "NC",
+   "sector_label": "Public 4-year",
+   "apps_2014": 4433.0,
+   "apps_2015": 4478.0,
+   "apps_2016": 5128.0,
+   "apps_2017": 4295.0,
+   "apps_2018": 3992.0,
+   "apps_2019": 4773.0,
+   "apps_2020": 5182.0,
+   "apps_2021": 5419.0,
+   "apps_2022": 7628.0,
+   "apps_2023": 9273.0,
+   "growth_19_23": 0.9428032684,
+   "admit_rate": 0.6855386606,
+   "yield_rate": 0.1389019978,
+   "enrolled": 883.0,
+   "enroll_total": 4776.0
+  },
+  {
+   "unitid": 201690,
+   "name": "Central State University",
+   "state": "OH",
+   "sector_label": "Public 4-year",
+   "apps_2014": 5944.0,
+   "apps_2015": 6502.0,
+   "apps_2016": 7669.0,
+   "apps_2017": 12517.0,
+   "apps_2018": 12353.0,
+   "apps_2019": 13464.0,
+   "apps_2020": 10191.0,
+   "apps_2021": 8019.0,
+   "apps_2022": 3814.0,
+   "apps_2023": 3291.0,
+   "growth_19_23": -0.75557041,
+   "admit_rate": 0.4600425403,
+   "yield_rate": 0.3791281374,
+   "enrolled": 574.0,
+   "enroll_total": 3454.0
+  },
+  {
+   "unitid": 206491,
+   "name": "Wilberforce University",
+   "state": "OH",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 1284.0,
+   "apps_2015": 1596.0,
+   "apps_2016": 3562.0,
+   "apps_2017": 2692.0,
+   "apps_2018": 3567.0,
+   "apps_2019": 3544.0,
+   "apps_2020": 2688.0,
+   "apps_2021": 2531.0,
+   "apps_2022": 4100.0,
+   "apps_2023": 12661.0,
+   "growth_19_23": 2.57251693,
+   "admit_rate": 0.5272885238,
+   "yield_rate": 0.0305572199,
+   "enrolled": 204.0,
+   "enroll_total": 617.0
+  },
+  {
+   "unitid": 213598,
+   "name": "Lincoln University",
+   "state": "PA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 5176.0,
+   "apps_2015": 3318.0,
+   "apps_2016": 3685.0,
+   "apps_2017": 3587.0,
+   "apps_2018": 4521.0,
+   "apps_2019": 4429.0,
+   "apps_2020": 3871.0,
+   "apps_2021": 3536.0,
+   "apps_2022": 6699.0,
+   "apps_2023": 5987.0,
+   "growth_19_23": 0.3517724091,
+   "admit_rate": 0.7836980124,
+   "yield_rate": 0.1174339301,
+   "enrolled": 551.0,
+   "enroll_total": 1848.0
+  },
+  {
+   "unitid": 217873,
+   "name": "Claflin University",
+   "state": "SC",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 5237.0,
+   "apps_2015": 5418.0,
+   "apps_2016": 9387.0,
+   "apps_2017": 9767.0,
+   "apps_2018": 9678.0,
+   "apps_2019": 9081.0,
+   "apps_2020": 9261.0,
+   "apps_2021": 8467.0,
+   "apps_2022": 7568.0,
+   "apps_2023": 6999.0,
+   "growth_19_23": -0.2292699042,
+   "admit_rate": 0.7255322189,
+   "yield_rate": 0.0897991335,
+   "enrolled": 456.0,
+   "enroll_total": 1835.0
+  },
+  {
+   "unitid": 218733,
+   "name": "South Carolina State University",
+   "state": "SC",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2911.0,
+   "apps_2015": 2445.0,
+   "apps_2016": 2847.0,
+   "apps_2017": 2521.0,
+   "apps_2018": 3415.0,
+   "apps_2019": 2631.0,
+   "apps_2020": 3128.0,
+   "apps_2021": 2497.0,
+   "apps_2022": 6833.0,
+   "apps_2023": 9830.0,
+   "growth_19_23": 2.7362219688,
+   "admit_rate": 0.817293998,
+   "yield_rate": 0.1343042071,
+   "enrolled": 1079.0,
+   "enroll_total": 3041.0
+  },
+  {
+   "unitid": 220181,
+   "name": "Fisk University",
+   "state": "TN",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 2544.0,
+   "apps_2015": 3004.0,
+   "apps_2016": 3793.0,
+   "apps_2017": 2801.0,
+   "apps_2018": 1894.0,
+   "apps_2019": 3034.0,
+   "apps_2020": 6345.0,
+   "apps_2021": 4281.0,
+   "apps_2022": 7268.0,
+   "apps_2023": 7982.0,
+   "growth_19_23": 1.6308503626,
+   "admit_rate": 0.579052869,
+   "yield_rate": 0.0692340978,
+   "enrolled": 320.0,
+   "enroll_total": 1005.0
+  },
+  {
+   "unitid": 220604,
+   "name": "Le Moyne-Owen College",
+   "state": "TN",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 489.0,
+   "apps_2015": 527.0,
+   "apps_2016": 645.0,
+   "apps_2017": 467.0,
+   "apps_2018": 419.0,
+   "apps_2019": 368.0,
+   "apps_2020": 231.0,
+   "apps_2021": 283.0,
+   "apps_2022": 451.0,
+   "apps_2023": 212.0,
+   "growth_19_23": -0.4239130435,
+   "admit_rate": 0.9716981132,
+   "yield_rate": 0.7718446602,
+   "enrolled": 159.0,
+   "enroll_total": 646.0
+  },
+  {
+   "unitid": 227429,
+   "name": "Paul Quinn College",
+   "state": "TX",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 1107.0,
+   "apps_2015": 3242.0,
+   "apps_2016": 1376.0,
+   "apps_2017": 696.0,
+   "apps_2018": 696.0,
+   "apps_2019": 667.0,
+   "apps_2020": 1403.0,
+   "apps_2021": 1117.0,
+   "apps_2022": 2048.0,
+   "apps_2023": 3398.0,
+   "growth_19_23": 4.0944527736,
+   "admit_rate": 0.3381400824,
+   "yield_rate": 0.1453437772,
+   "enrolled": 167.0,
+   "enroll_total": 602.0
+  },
+  {
+   "unitid": 227526,
+   "name": "Prairie View A & M University",
+   "state": "TX",
+   "sector_label": "Public 4-year",
+   "apps_2014": 9850.0,
+   "apps_2015": 5067.0,
+   "apps_2016": 5660.0,
+   "apps_2017": 6422.0,
+   "apps_2018": 7158.0,
+   "apps_2019": 6196.0,
+   "apps_2020": 7802.0,
+   "apps_2021": 6753.0,
+   "apps_2022": 5691.0,
+   "apps_2023": 8777.0,
+   "growth_19_23": 0.4165590704,
+   "admit_rate": 0.7529907713,
+   "yield_rate": 0.3195642306,
+   "enrolled": 2112.0,
+   "enroll_total": 9517.0
+  },
+  {
+   "unitid": 229063,
+   "name": "Texas Southern University",
+   "state": "TX",
+   "sector_label": "Public 4-year",
+   "apps_2014": 10111.0,
+   "apps_2015": 10487.0,
+   "apps_2016": 10878.0,
+   "apps_2017": 12995.0,
+   "apps_2018": 13776.0,
+   "apps_2019": 8554.0,
+   "apps_2020": 6687.0,
+   "apps_2021": 10554.0,
+   "apps_2022": 8582.0,
+   "apps_2023": 7867.0,
+   "growth_19_23": -0.0803133037,
+   "admit_rate": 0.9335197661,
+   "yield_rate": 0.2256263617,
+   "enrolled": 1657.0,
+   "enroll_total": 8469.0
+  },
+  {
+   "unitid": 232265,
+   "name": "Hampton University",
+   "state": "VA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 19473.0,
+   "apps_2015": 10258.0,
+   "apps_2016": 11165.0,
+   "apps_2017": 12130.0,
+   "apps_2018": 19733.0,
+   "apps_2019": 9551.0,
+   "apps_2020": 10811.0,
+   "apps_2021": 13192.0,
+   "apps_2022": 15015.0,
+   "apps_2023": 12119.0,
+   "growth_19_23": 0.2688723694,
+   "admit_rate": 0.4827130951,
+   "yield_rate": 0.2063247863,
+   "enrolled": 1207.0,
+   "enroll_total": 3649.0
+  },
+  {
+   "unitid": 232937,
+   "name": "Norfolk State University",
+   "state": "VA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 2817.0,
+   "apps_2015": 2445.0,
+   "apps_2016": 4439.0,
+   "apps_2017": 6008.0,
+   "apps_2018": 7442.0,
+   "apps_2019": 7172.0,
+   "apps_2020": 6944.0,
+   "apps_2021": 6490.0,
+   "apps_2022": 8884.0,
+   "apps_2023": 10211.0,
+   "growth_19_23": 0.4237311768,
+   "admit_rate": 0.8746449907,
+   "yield_rate": 0.1682902251,
+   "enrolled": 1503.0,
+   "enroll_total": 6045.0
+  },
+  {
+   "unitid": 234155,
+   "name": "Virginia State University",
+   "state": "VA",
+   "sector_label": "Public 4-year",
+   "apps_2014": 5923.0,
+   "apps_2015": 6650.0,
+   "apps_2016": 5722.0,
+   "apps_2017": 6307.0,
+   "apps_2018": 7007.0,
+   "apps_2019": 7715.0,
+   "apps_2020": 9912.0,
+   "apps_2021": 9978.0,
+   "apps_2022": 8230.0,
+   "apps_2023": 10577.0,
+   "growth_19_23": 0.3709656513,
+   "admit_rate": 0.8909898837,
+   "yield_rate": 0.1536502547,
+   "enrolled": 1448.0,
+   "enroll_total": 5190.0
+  },
+  {
+   "unitid": 234164,
+   "name": "Virginia Union University",
+   "state": "VA",
+   "sector_label": "Private nonprofit 4-year",
+   "apps_2014": 10021.0,
+   "apps_2015": 7337.0,
+   "apps_2016": 6026.0,
+   "apps_2017": 4296.0,
+   "apps_2018": 6397.0,
+   "apps_2019": 4182.0,
+   "apps_2020": 6208.0,
+   "apps_2021": 4006.0,
+   "apps_2022": 4386.0,
+   "apps_2023": 2771.0,
+   "growth_19_23": -0.337398374,
+   "admit_rate": 0.9772645254,
+   "yield_rate": 0.1532496307,
+   "enrolled": 415.0,
+   "enroll_total": 1662.0
+  },
+  {
+   "unitid": 237215,
+   "name": "Bluefield State University",
+   "state": "WV",
+   "sector_label": "Public 4-year",
+   "apps_2014": 1046.0,
+   "apps_2015": 618.0,
+   "apps_2016": 653.0,
+   "apps_2017": 577.0,
+   "apps_2018": 604.0,
+   "apps_2019": 470.0,
+   "apps_2020": 792.0,
+   "apps_2021": 1019.0,
+   "apps_2022": 844.0,
+   "apps_2023": 720.0,
+   "growth_19_23": 0.5319148936,
+   "admit_rate": 0.8722222222,
+   "yield_rate": 0.3439490446,
+   "enrolled": 216.0,
+   "enroll_total": 1270.0
+  },
+  {
+   "unitid": 237899,
+   "name": "West Virginia State University",
+   "state": "WV",
+   "sector_label": "Public 4-year",
+   "apps_2014": 1241.0,
+   "apps_2015": 1439.0,
+   "apps_2016": 3462.0,
+   "apps_2017": 3182.0,
+   "apps_2018": 1924.0,
+   "apps_2019": 2242.0,
+   "apps_2020": 3235.0,
+   "apps_2021": 2959.0,
+   "apps_2022": 2775.0,
+   "apps_2023": 4465.0,
+   "growth_19_23": 0.9915254237,
+   "admit_rate": 0.9637178052,
+   "yield_rate": 0.0748315129,
+   "enrolled": 322.0,
+   "enroll_total": 3458.0
+  },
+  {
+   "unitid": 243665,
+   "name": "University of the Virgin Islands",
+   "state": "VI",
+   "sector_label": "Public 4-year",
+   "apps_2014": 752.0,
+   "apps_2015": 1094.0,
+   "apps_2016": 1789.0,
+   "apps_2017": 899.0,
+   "apps_2018": 721.0,
+   "apps_2019": 914.0,
+   "apps_2020": 640.0,
+   "apps_2021": 567.0,
+   "apps_2022": 612.0,
+   "apps_2023": 860.0,
+   "growth_19_23": -0.0590809628,
+   "admit_rate": 0.9744186047,
+   "yield_rate": 0.4081145585,
+   "enrolled": 342.0,
+   "enroll_total": 1739.0
+  }
+ ]
+}
