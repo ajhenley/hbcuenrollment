@@ -29,6 +29,7 @@ src/hbcu/
   forecast.py    naive / drift / damped-trend ETS / linear models, rolling-origin backtest
   run.py         end-to-end pipeline -> reports/results.json, data/processed/*.csv
   export.py      report datasets (JSON with the producing code embedded)
+  app.py         Streamlit dashboard over the exported datasets
 tests/           unit tests (pytest)
 reports/
   results.json   every estimate
@@ -43,6 +44,15 @@ pip install -e .[dev]
 PYTHONPATH=src python -m hbcu.run      # downloads ~110 MB of IPEDS files to data/raw on first run
 PYTHONPATH=src python -m hbcu.export
 pytest
+```
+
+## Dashboard
+
+An interactive Streamlit dashboard reads the exported report datasets:
+
+```bash
+pip install -e .[dashboard]
+streamlit run src/hbcu/app.py          # opens at http://localhost:8501
 ```
 
 ## Methods
