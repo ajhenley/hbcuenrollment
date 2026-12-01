@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large IPEDS downloads (re-fetched by hbcu.run) and intermediate CSVs.
+# The dashboard only needs reports/data/*.json, which IS committed.
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
